@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T21:36+07:00",
- "today": "2026-12-01",
- "weekday": "Thứ 3",
+ "generated_at": "2026-12-02T04:56+07:00",
+ "today": "2026-12-02",
+ "weekday": "Thứ 4",
  "commentary": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "status": "normal",
   "headline": "Đang chờ số liệu kỳ mới.",
   "paragraphs": [
@@ -1860,7 +1860,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 229,
+  "forecasts": 232,
   "start": "2026-11-03",
   "games": {
    "mega": {
