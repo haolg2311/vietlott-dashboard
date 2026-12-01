@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30T21:36+07:00",
- "today": "2026-11-30",
- "weekday": "Thứ 2",
+ "generated_at": "2026-12-01T10:08+07:00",
+ "today": "2026-12-01",
+ "weekday": "Thứ 3",
  "commentary": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "status": "normal",
   "headline": "Các kỳ tới đều chấm Nghỉ.",
   "paragraphs": [
@@ -1856,7 +1856,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 221,
+  "forecasts": 224,
   "start": "2026-11-03",
   "games": {
    "mega": {
