@@ -1,21 +1,17 @@
 {
- "generated_at": "2026-12-02T04:56+07:00",
+ "generated_at": "2026-12-02T10:48+07:00",
  "today": "2026-12-02",
  "weekday": "Thứ 4",
  "commentary": {
   "date": "2026-12-02",
   "status": "normal",
-  "headline": "Đang chờ số liệu kỳ mới.",
+  "headline": "Các kỳ tới đều chấm Nghỉ.",
   "paragraphs": [
-   "Chưa có kết quả kỳ mới nhất của Power 6/55. Nhận định sẽ cập nhật khi có số liệu."
+   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1596 4.300đ, Power 6/55 kỳ 1432 3.840đ, Lotto 5/35 kỳ 1043 3.251đ. Mega 6/45 và Power 6/55 chuyển sang Chơi nhẹ khi giá trị vé đạt 45% giá vé, Lotto 5/35 chỉ được cân nhắc ở kỳ chia giải."
   ]
  },
- "warnings": [
-  "Power 6/55: chưa có jackpot kỳ 1431, sẽ cập nhật ở lượt sau."
- ],
- "stale": [
-  "Power 6/55"
- ],
+ "warnings": [],
+ "stale": [],
  "next": [
   {
    "game": "lotto",
@@ -138,37 +134,37 @@
    "id": 1432,
    "date": "2026-12-03",
    "weekday": "Thứ 5",
-   "jackpot": 60332000000,
-   "jackpot2": 4514000000.0,
-   "tickets_est": 1410000.0,
+   "jackpot": 61586000000,
+   "jackpot2": 4128000000,
+   "tickets_est": 1520000.0,
    "ev": {
     "fixed": 1317,
-    "jackpot": 1828,
-    "jackpot2": 729,
-    "total": 3875,
-    "pct": 38.7
+    "jackpot": 1863,
+    "jackpot2": 660,
+    "total": 3840,
+    "pct": 38.4
    },
    "verdict": "Nghỉ",
    "tickets": 0,
    "sets": [
     [
-     34,
-     37,
-     39,
-     46,
-     50,
+     6,
+     36,
+     48,
+     52,
+     53,
      55
     ],
     [
-     3,
-     13,
-     14,
-     46,
-     47,
-     50
+     20,
+     39,
+     41,
+     42,
+     45,
+     51
     ]
    ],
-   "crowd": 0.809
+   "crowd": 0.798
   }
  ],
  "latest": {
@@ -203,8 +199,8 @@
    "extra": [
     30
    ],
-   "jackpot": null,
-   "jackpot_winners": null
+   "jackpot": 58330702200,
+   "jackpot_winners": 0
   },
   "lotto": {
    "id": 1042,
@@ -439,13 +435,6 @@
   ],
   "power": [
    {
-    "id": 1401,
-    "date": "2026-09-22",
-    "jackpot": 79393690200,
-    "winners": 0,
-    "pct": 44.0
-   },
-   {
     "id": 1402,
     "date": "2026-09-24",
     "jackpot": 86776952700,
@@ -639,7 +628,7 @@
     "date": "2026-11-26",
     "jackpot": 51820878000,
     "winners": 0,
-    "pct": 36.6
+    "pct": 35.4
    },
    {
     "id": 1430,
@@ -647,6 +636,13 @@
     "jackpot": 54689862000,
     "winners": 0,
     "pct": 35.1
+   },
+   {
+    "id": 1431,
+    "date": "2026-12-01",
+    "jackpot": 58330702200,
+    "winners": 0,
+    "pct": 36.9
    }
   ]
  },
@@ -1188,9 +1184,9 @@
    ]
   },
   "power": {
-   "draws": 1349,
-   "r": 0.39,
-   "validated": 0.809,
+   "draws": 1350,
+   "r": 0.41,
+   "validated": 0.798,
    "least": [
     47,
     40,
@@ -1199,7 +1195,7 @@
     41,
     55,
     44,
-    51
+    49
    ],
    "most": [
     9,
@@ -1207,8 +1203,8 @@
     7,
     5,
     10,
-    12,
     3,
+    12,
     19
    ]
   },
@@ -1245,9 +1241,9 @@
    "100": 83400000000.0
   },
   "power": {
-   "45": 81000000000.0,
-   "55": 114000000000.0,
-   "100": 262500000000.0
+   "45": 83400000000.0,
+   "55": 116500000000.0,
+   "100": 265200000000.0
   }
  },
  "tests": {
@@ -1872,12 +1868,12 @@
     "sets": 24
    },
    "power": {
-    "scored": 12,
+    "scored": 13,
     "jackpot_error": 0.8,
-    "tickets_error": 14.1,
-    "set_hits": 0.875,
+    "tickets_error": 12.0,
+    "set_hits": 0.808,
     "set_hits_expected": 0.655,
-    "sets": 24
+    "sets": 26
    },
    "lotto": {
     "scored": 57,
@@ -1925,7 +1921,7 @@
  },
  "filter_check": {
   "tickets": 113080,
-  "filter_win_pct": 1.88,
+  "filter_win_pct": 1.89,
   "random_win_pct": 1.84,
   "theory_win_pct": 1.85
  },
