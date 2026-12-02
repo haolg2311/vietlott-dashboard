@@ -1,4 +1,4 @@
-name: Lấy lịch sử Mega Power
+name: Thử đọc Power mới nhất
 on:
   push:
     branches: [probe-mp]
@@ -6,22 +6,24 @@ on:
 permissions:
   contents: write
 jobs:
-  backfill:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy:
-      max-parallel: 1
-      matrix:
-        include:
-          - {game: mega, lo: 198, hi: 1600}
-          - {game: power, lo: 1, hi: 1500}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/backfill_mp.py ${{ matrix.game }} ${{ matrix.lo }} ${{ matrix.hi }} | tee log_${{ matrix.game }}.txt
       - run: |
+          git fetch -q origin main && git checkout -q origin/main -- scripts/fetch_results.py
+          mkdir -p probe2
+          python - <<'P'
+          import sys; sys.path.insert(0,'scripts')
+          import fetch_results as f, json
+          out={}
+          for name,url in (('dp','https://xosodaiphat.com/xs-power-xo-so-power-655.html'),('xskt','https://xskt.com.vn/xspower')):
+              t=f.text_of(url); i=t.find('1431'); out[name]=t[max(0,i-300):i+1500]
+              if name=='dp': out['dp_parsed']={k:v for k,v in f.parse_power(t).items() if k>=1429}
+          json.dump(out,open('probe2/power.json','w'),ensure_ascii=False,indent=1,default=str)
+          P
           git config user.name probe; git config user.email probe@users.noreply.github.com
-          git add data/${{ matrix.game }}_history.json log_${{ matrix.game }}.txt; git commit -q -m "Lịch sử ${{ matrix.game }}"
-          for i in 1 2 3; do git pull -q --rebase origin probe-mp && git push -q origin probe-mp && exit 0; sleep 10; done; exit 1
+          git add probe2; git commit -q -m "Kết quả thử Power"; git push -q origin HEAD:probe-mp
