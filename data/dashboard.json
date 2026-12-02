@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:48+07:00",
+ "generated_at": "2026-12-02T10:52+07:00",
  "today": "2026-12-02",
  "weekday": "Thứ 4",
  "commentary": {
@@ -1860,30 +1860,40 @@
   "start": "2026-11-03",
   "games": {
    "mega": {
-    "scored": 12,
+    "scored": 3,
     "jackpot_error": 0.8,
-    "tickets_error": 5.5,
-    "set_hits": 0.792,
+    "tickets_error": 5.9,
+    "scored_all": 12,
+    "jackpot_error_all": 0.8,
+    "tickets_error_all": 5.5,
+    "set_hits": 0.833,
     "set_hits_expected": 0.8,
-    "sets": 24
+    "sets": 6
    },
    "power": {
-    "scored": 13,
-    "jackpot_error": 0.8,
-    "tickets_error": 12.0,
-    "set_hits": 0.808,
+    "scored": 4,
+    "jackpot_error": 1.0,
+    "tickets_error": 1.7,
+    "scored_all": 13,
+    "jackpot_error_all": 0.8,
+    "tickets_error_all": 12.0,
+    "set_hits": 0.5,
     "set_hits_expected": 0.655,
-    "sets": 26
+    "sets": 8
    },
    "lotto": {
-    "scored": 57,
-    "jackpot_error": 1.4,
-    "tickets_error": 24.5,
-    "set_hits": 0.7,
+    "scored": 16,
+    "jackpot_error": 1.1,
+    "tickets_error": 14.5,
+    "scored_all": 57,
+    "jackpot_error_all": 1.4,
+    "tickets_error_all": 24.5,
+    "set_hits": 0.75,
     "set_hits_expected": 0.714,
-    "sets": 130
+    "sets": 32
    }
   },
+  "since": "2026-11-24",
   "rolldowns": [
    {
     "id": 988,
@@ -1915,8 +1925,8 @@
    }
   ],
   "target_miss": {
-   "median": 14.0,
-   "count": 20
+   "median": null,
+   "count": 0
   }
  },
  "filter_check": {
