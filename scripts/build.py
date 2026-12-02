@@ -255,6 +255,7 @@ def pick_filtered(rng, pool, last_main):
             return sorted(nums)
 
 
+METHOD_SINCE = "2026-11-24"  # ngày đổi sang cách ước tính hiện tại (vé bán theo khung giờ, theo jackpot; ngày chia giải theo mức Độc đắc)
 POP_SHAPE = {"mega": (45, 6), "power": (55, 6), "lotto": (35, 5)}
 
 
@@ -948,15 +949,18 @@ def update_forecast_log(all_rows, all_draws, valid_rows, lotto, now):
             if e["game"] == game and e["actual"] is not None:
                 last[e["id"]] = e
         rows = list(last.values())
-        jack = [e["actual"]["jackpot_error_pct"] for e in rows if e["actual"]["jackpot_error_pct"] is not None]
-        tick = [e["actual"]["tickets_error_pct"] for e in rows if e["actual"]["tickets_error_pct"] is not None]
-        hits = [h for e in rows for h in e["actual"]["set_hits"]]
+        now_rows = [e for e in rows if e["draw_date"] >= METHOD_SINCE]
+        err = lambda rs, key: round(median(v), 1) if (v := [e["actual"][key] for e in rs if e["actual"][key] is not None]) else None
+        hits = [h for e in now_rows for h in e["actual"]["set_hits"]]
         summary["games"][game] = {
-            "scored": len(rows), "jackpot_error": round(median(jack), 1) if jack else None,
-            "tickets_error": round(median(tick), 1) if tick else None,
+            "scored": len(now_rows), "jackpot_error": err(now_rows, "jackpot_error_pct"),
+            "tickets_error": err(now_rows, "tickets_error_pct"),
+            "scored_all": len(rows), "jackpot_error_all": err(rows, "jackpot_error_pct"),
+            "tickets_error_all": err(rows, "tickets_error_pct"),
             "set_hits": round(mean(hits), 3) if hits else None, "set_hits_expected": round(k * k / n, 3),
             "sets": len(hits),
         }
+    summary["since"] = METHOD_SINCE
     checks = []
     for x in lotto["rolldown_days"]:
         made = [e for e in log if e["game"] == "lotto" and e.get("target_id") == x["id"] and e["id"] <= x["id"]]
@@ -972,7 +976,7 @@ def update_forecast_log(all_rows, all_draws, valid_rows, lotto, now):
     for x in lotto["rolldown_days"]:
         made = {}
         for e in log:
-            if e["game"] == "lotto" and e.get("target_id") and x["id"] - 20 <= e["id"] < x["id"]:
+            if e["game"] == "lotto" and e.get("target_id") and x["id"] - 20 <= e["id"] < x["id"] and e["run_at"][:10] >= METHOD_SINCE:
                 made[e["id"]] = e  # mỗi kỳ lấy dự báo cuối cùng trước kỳ đó
         misses += [abs(e["target_id"] - x["id"]) for e in made.values()]
     summary["target_miss"] = {"median": median(misses) if misses else None, "count": len(misses)}

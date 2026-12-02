@@ -175,9 +175,10 @@
     const acRow = (label, get) => `<div><span>${label}</span>${cols.map((g) => `<span>${get(ac.games[g])}</span>`).join('')}</div>`;
     const off = (v) => (v === null ? 'Chưa có' : pct(v));
     const scored = cols.reduce((n, g) => n + ac.games[g].scored, 0);
+    const allTxt = cols.filter((g) => ac.games[g].tickets_error_all !== null).map((g) => `${names[g].split(' ')[0]} ${pct(ac.games[g].tickets_error_all)}`).join(', ');
     $('acc-note').textContent = scored
-      ? `Sổ dự báo bắt đầu từ ${dmy(ac.start)}. Mỗi kỳ lấy dự báo gần giờ quay nhất so với kết quả thật, sai số là trung vị các kỳ.`
-      : `Sổ dự báo bắt đầu từ ${dmy(ac.start)}. Chưa có kỳ nào đủ kết quả để chấm.`;
+      ? `Chấm theo cách ước tính hiện tại, áp dụng từ ${dmy(ac.since)}. Mỗi kỳ lấy dự báo gần giờ quay nhất so với kết quả thật, sai số là trung vị các kỳ. Tính cả giai đoạn từ ${dmy(ac.start)} với cách cũ, sai số vé bán là ${allTxt}.`
+      : `Cách ước tính hiện tại áp dụng từ ${dmy(ac.since)}. Chưa có kỳ nào đủ kết quả để chấm.`;
     $('acc').innerHTML = `<div><span></span><b>Mega</b><b>Power</b><b>Lotto</b></div>
       ${acRow('Số kỳ đã chấm', (x) => x.scored)}
       ${acRow('Sai số jackpot', (x) => off(x.jackpot_error))}
@@ -190,7 +191,7 @@
     $('roll-title').hidden = !rc.length;
     $('roll-note').hidden = !rc.length;
     const tm = ac.target_miss || {};
-    $('roll-note').textContent = `Dự báo là số trang đưa ra trước giờ quay. Giá trị vé thực tế được tính lại theo Độc đắc và vé bán thật.${tm.count ? ` Dự báo kỳ chia giải trong 20 kỳ trước đó lệch trung vị ${num(tm.median)} kỳ (${tm.count} lần dự báo).` : ''}`;
+    $('roll-note').textContent = `Dự báo là số trang đưa ra trước giờ quay. Giá trị vé thực tế được tính lại theo Độc đắc và vé bán thật.${tm.count ? ` Dự báo kỳ chia giải trong 20 kỳ trước đó lệch trung vị ${num(tm.median)} kỳ (${tm.count} lần dự báo).` : ` Độ lệch dự báo ngày chia giải sẽ được chấm từ kỳ chia giải đầu tiên sau ${dmy(ac.since)}.`}`;
     $('roll-checks').innerHTML = rc.slice().reverse().map((r) => `<li><div class="head"><b>Kỳ ${r.id}, ${dmy(r.date)}${r.verdict ? `, chấm ${esc(r.verdict)}` : ''}</b><span>${r.rolled ? 'Có chia giải' : 'Có người trúng Độc đắc, không chia giải'}</span></div>
       <dl><dt class="cols"></dt><dd class="cols">Dự báo</dd><dd class="cols">Thực tế</dd>
       <dt>Độc đắc</dt><dd>${bn(r.jackpot_est)}</dd><dd>${bn(r.jackpot)}</dd>
