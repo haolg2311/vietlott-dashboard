@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T13:36+07:00",
+ "generated_at": "2026-12-04T19:17+07:00",
  "today": "2026-12-04",
  "weekday": "Thứ 6",
  "commentary": {
   "date": "2026-12-04",
   "status": "normal",
-  "headline": "Mega 6/45 kỳ 1597 đáng cân nhắc.",
+  "headline": "Mega 6/45 kỳ 1599 đáng cân nhắc.",
   "paragraphs": [
-   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1597 4.568đ, Power 6/55 kỳ 1433 3.758đ, Lotto 5/35 kỳ 1048 3.419đ."
+   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1599 4.890đ, Power 6/55 kỳ 1433 3.758đ, Lotto 5/35 kỳ 1048 3.419đ."
   ]
  },
  "warnings": [],
@@ -91,44 +91,6 @@
    }
   },
   {
-   "game": "mega",
-   "name": "Mega 6/45",
-   "id": 1597,
-   "date": "2026-12-04",
-   "weekday": "Thứ 6",
-   "jackpot": 30930000000,
-   "jackpot2": 0,
-   "tickets_est": 1090000.0,
-   "ev": {
-    "fixed": 1370,
-    "jackpot": 3198,
-    "jackpot2": 0,
-    "total": 4568,
-    "pct": 45.7
-   },
-   "verdict": "Chơi nhẹ",
-   "tickets": 2,
-   "sets": [
-    [
-     1,
-     10,
-     22,
-     30,
-     31,
-     43
-    ],
-    [
-     1,
-     12,
-     14,
-     22,
-     34,
-     40
-    ]
-   ],
-   "crowd": 0.935
-  },
-  {
    "game": "power",
    "name": "Power 6/55",
    "id": 1433,
@@ -165,23 +127,61 @@
     ]
    ],
    "crowd": 0.801
+  },
+  {
+   "game": "mega",
+   "name": "Mega 6/45",
+   "id": 1599,
+   "date": "2026-12-06",
+   "weekday": "Chủ nhật",
+   "jackpot": 34055000000,
+   "jackpot2": 0,
+   "tickets_est": 1100000.0,
+   "ev": {
+    "fixed": 1370,
+    "jackpot": 3520,
+    "jackpot2": 0,
+    "total": 4890,
+    "pct": 48.9
+   },
+   "verdict": "Chơi nhẹ",
+   "tickets": 2,
+   "sets": [
+    [
+     2,
+     17,
+     27,
+     28,
+     34,
+     41
+    ],
+    [
+     1,
+     30,
+     34,
+     36,
+     42,
+     44
+    ]
+   ],
+   "crowd": 0.925
   }
  ],
  "latest": {
   "mega": {
-   "id": 1596,
-   "date": "2026-12-02",
-   "weekday": "Thứ 4",
+   "id": 1598,
+   "date": "2026-12-04",
+   "weekday": "Thứ 6",
    "main": [
-    4,
-    15,
-    29,
-    36,
-    39,
+    13,
+    23,
+    30,
+    32,
+    33,
     40
    ],
    "extra": [],
-   "jackpot": 28624521500,
+   "jackpot": 31440357500,
    "jackpot_winners": 0
   },
   "power": {
@@ -222,13 +222,6 @@
  },
  "ev_history": {
   "mega": [
-   {
-    "id": 1567,
-    "date": "2026-09-25",
-    "jackpot": 124270821000,
-    "winners": 0,
-    "pct": 125.2
-   },
    {
     "id": 1568,
     "date": "2026-09-27",
@@ -431,6 +424,13 @@
     "jackpot": 28624521500,
     "winners": 0,
     "pct": 43.4
+   },
+   {
+    "id": 1598,
+    "date": "2026-12-04",
+    "jackpot": 31440357500,
+    "winners": 0,
+    "pct": 46.5
    }
   ],
   "power": [
@@ -1237,7 +1237,7 @@
  "breakeven": {
   "mega": {
    "45": 30300000000.0,
-   "55": 39900000000.0,
+   "55": 40000000000.0,
    "100": 83500000000.0
   },
   "power": {
@@ -1248,14 +1248,14 @@
  },
  "tests": {
   "mega": {
-   "draws": 1399,
+   "draws": 1401,
    "first_id": 198,
-   "last_id": 1596,
+   "last_id": 1598,
    "first_date": "2017-10-25",
-   "chi2": 34.6,
+   "chi2": 34.1,
    "df": 44,
-   "p": 0.844,
-   "expected_count": 186.5,
+   "p": 0.857,
+   "expected_count": 186.8,
    "counts": [
     186,
     177,
@@ -1269,7 +1269,7 @@
     206,
     189,
     170,
-    187,
+    189,
     182,
     176,
     192,
@@ -1279,24 +1279,24 @@
     200,
     169,
     206,
-    189,
+    191,
     202,
     182,
     186,
     191,
     199,
     190,
-    195,
+    197,
     194,
-    167,
-    183,
+    169,
+    185,
     187,
     188,
     185,
     199,
     167,
     175,
-    176,
+    178,
     195,
     179,
     186,
@@ -1304,67 +1304,67 @@
     192
    ],
    "z": [
-    -0.04,
-    -0.75,
-    -1.22,
-    0.74,
-    -0.44,
-    0.04,
-    1.37,
-    -0.75,
-    -0.59,
-    1.53,
-    0.19,
-    -1.3,
-    0.04,
-    -0.36,
-    -0.83,
-    0.43,
-    -1.93,
-    -0.04,
-    1.14,
-    1.06,
-    -1.38,
-    1.53,
-    0.19,
-    1.22,
-    -0.36,
-    -0.04,
-    0.35,
-    0.98,
-    0.27,
-    0.67,
-    0.59,
-    -1.54,
-    -0.28,
-    0.04,
-    0.12,
-    -0.12,
-    0.98,
-    -1.54,
-    -0.91,
-    -0.83,
-    0.67,
-    -0.59,
-    -0.04,
-    1.3,
-    0.43
+    -0.06,
+    -0.77,
+    -1.24,
+    0.72,
+    -0.46,
+    0.02,
+    1.35,
+    -0.77,
+    -0.61,
+    1.51,
+    0.17,
+    -1.32,
+    0.17,
+    -0.38,
+    -0.85,
+    0.41,
+    -1.95,
+    -0.06,
+    1.12,
+    1.04,
+    -1.4,
+    1.51,
+    0.33,
+    1.19,
+    -0.38,
+    -0.06,
+    0.33,
+    0.96,
+    0.25,
+    0.8,
+    0.57,
+    -1.4,
+    -0.14,
+    0.02,
+    0.09,
+    -0.14,
+    0.96,
+    -1.56,
+    -0.93,
+    -0.69,
+    0.64,
+    -0.61,
+    -0.06,
+    1.27,
+    0.41
    ],
    "outside": 0,
    "outside_expected": 2.2,
    "hot": {
-    "mean": 0.786,
+    "mean": 0.787,
     "expected": 0.8,
-    "z": -0.66,
-    "p": 0.508,
-    "draws": 1369
+    "z": -0.61,
+    "p": 0.54,
+    "draws": 1371
    },
    "cold": {
-    "mean": 0.768,
+    "mean": 0.767,
     "expected": 0.8,
-    "z": -1.49,
-    "p": 0.136,
-    "draws": 1369
+    "z": -1.54,
+    "p": 0.123,
+    "draws": 1371
    }
   },
   "power": {
@@ -1610,14 +1610,113 @@
  },
  "portfolio": {
   "start": "2026-11-02",
-  "week_used": 2,
+  "week_used": 6,
   "week_cap": 10,
-  "spent": 200000,
+  "spent": 240000,
   "returned": 20000,
   "returned_baseline": 30000,
   "skipped": 27,
-  "resolved": 29,
+  "resolved": 31,
   "log": [
+   {
+    "game": "mega",
+    "id": 1599,
+    "date": "2026-12-06",
+    "verdict": "Chơi nhẹ",
+    "ev_pct": 48.9,
+    "tickets": [
+     [
+      2,
+      17,
+      27,
+      28,
+      34,
+      41
+     ],
+     [
+      1,
+      30,
+      34,
+      36,
+      42,
+      44
+     ]
+    ],
+    "baseline": [
+     [
+      6,
+      7,
+      20,
+      36,
+      38,
+      39
+     ],
+     [
+      8,
+      14,
+      15,
+      31,
+      33,
+      42
+     ]
+    ],
+    "status": "pending"
+   },
+   {
+    "game": "mega",
+    "id": 1598,
+    "date": "2026-12-04",
+    "verdict": "Chơi nhẹ",
+    "ev_pct": 48.0,
+    "tickets": [
+     [
+      3,
+      6,
+      20,
+      37,
+      40,
+      41
+     ],
+     [
+      1,
+      3,
+      15,
+      20,
+      22,
+      43
+     ]
+    ],
+    "baseline": [
+     [
+      5,
+      13,
+      21,
+      22,
+      32,
+      34
+     ],
+     [
+      1,
+      10,
+      16,
+      20,
+      23,
+      44
+     ]
+    ],
+    "status": "done",
+    "returned": 0,
+    "returned_baseline": 0,
+    "jackpot_hits": [],
+    "numbers": [
+     13,
+     23,
+     30,
+     32,
+     33,
+     40
+    ]
+   },
    {
     "game": "power",
     "id": 1433,
@@ -1670,7 +1769,18 @@
       42
      ]
     ],
-    "status": "pending"
+    "status": "done",
+    "returned": 0,
+    "returned_baseline": 0,
+    "jackpot_hits": [],
+    "numbers": [
+     13,
+     23,
+     30,
+     32,
+     33,
+     40
+    ]
    },
    {
     "game": "power",
@@ -1843,66 +1953,23 @@
      24,
      38
     ]
-   },
-   {
-    "game": "power",
-    "id": 1428,
-    "date": "2026-11-24",
-    "verdict": "Nghỉ",
-    "ev_pct": 33.2,
-    "tickets": [],
-    "baseline": [],
-    "status": "done",
-    "returned": 0,
-    "returned_baseline": 0,
-    "jackpot_hits": [],
-    "numbers": [
-     36,
-     40,
-     43,
-     46,
-     50,
-     55,
-     15
-    ]
-   },
-   {
-    "game": "mega",
-    "id": 1592,
-    "date": "2026-11-22",
-    "verdict": "Nghỉ",
-    "ev_pct": 32.3,
-    "tickets": [],
-    "baseline": [],
-    "status": "done",
-    "returned": 0,
-    "returned_baseline": 0,
-    "jackpot_hits": [],
-    "numbers": [
-     1,
-     13,
-     14,
-     18,
-     23,
-     39
-    ]
    }
   ]
  },
  "accuracy": {
-  "forecasts": 249,
+  "forecasts": 253,
   "start": "2026-11-03",
   "games": {
    "mega": {
-    "scored": 4,
-    "jackpot_error": 1.0,
-    "tickets_error": 5.0,
-    "scored_all": 13,
-    "jackpot_error_all": 0.8,
-    "tickets_error_all": 5.0,
-    "set_hits": 1.125,
+    "scored": 5,
+    "jackpot_error": 1.1,
+    "tickets_error": 5.9,
+    "scored_all": 14,
+    "jackpot_error_all": 0.9,
+    "tickets_error_all": 5.5,
+    "set_hits": 1,
     "set_hits_expected": 0.8,
-    "sets": 8
+    "sets": 10
    },
    "power": {
     "scored": 5,
@@ -1964,7 +2031,7 @@
   }
  },
  "filter_check": {
-  "tickets": 113160,
+  "tickets": 113240,
   "filter_win_pct": 1.89,
   "random_win_pct": 1.84,
   "theory_win_pct": 1.85
