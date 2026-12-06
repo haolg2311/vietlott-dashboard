@@ -1,16 +1,18 @@
 {
- "generated_at": "2026-12-06T22:16+07:00",
- "today": "2026-12-06",
- "weekday": "Chủ nhật",
+ "generated_at": "2026-12-07T01:13+07:00",
+ "today": "2026-12-07",
+ "weekday": "Thứ 2",
  "commentary": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "status": "normal",
   "headline": "Mega 6/45 kỳ 1600 đáng cân nhắc.",
   "paragraphs": [
-   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1600 5.596đ, Power 6/55 kỳ 1434 3.844đ, Lotto 5/35 kỳ 1053 3.172đ."
+   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1600 5.593đ, Power 6/55 kỳ 1434 3.844đ, Lotto 5/35 kỳ 1053 3.172đ."
   ]
  },
- "warnings": [],
+ "warnings": [
+  "Mega 6/45 kỳ 1598: hai nguồn lệch nhau, đã bỏ kỳ này."
+ ],
  "stale": [],
  "next": [
   {
@@ -136,56 +138,56 @@
    "weekday": "Thứ 4",
    "jackpot": 41176000000,
    "jackpot2": 0,
-   "tickets_est": 1220000.0,
+   "tickets_est": 1230000.0,
    "ev": {
     "fixed": 1370,
-    "jackpot": 4226,
+    "jackpot": 4223,
     "jackpot2": 0,
-    "total": 5596,
-    "pct": 56.0
+    "total": 5593,
+    "pct": 55.9
    },
    "verdict": "Chơi",
    "tickets": 5,
    "sets": [
     [
-     14,
-     17,
-     21,
-     26,
-     31,
-     32
-    ],
-    [
-     4,
-     16,
+     1,
+     7,
      20,
      30,
      33,
      34
     ],
     [
-     5,
-     17,
+     18,
+     25,
+     30,
+     31,
+     34,
+     43
+    ],
+    [
+     1,
+     2,
+     19,
      20,
+     29,
+     33
+    ],
+    [
+     14,
+     15,
+     21,
+     31,
+     40,
+     42
+    ],
+    [
+     3,
+     18,
+     29,
      32,
      34,
-     45
-    ],
-    [
-     1,
-     16,
-     20,
-     22,
-     43,
-     44
-    ],
-    [
-     1,
-     14,
-     20,
-     21,
-     38,
-     44
+     37
     ]
    ],
    "crowd": 0.931
@@ -246,6 +248,13 @@
  },
  "ev_history": {
   "mega": [
+   {
+    "id": 1568,
+    "date": "2026-09-27",
+    "jackpot": 139776125000,
+    "winners": 0,
+    "pct": 140.4
+   },
    {
     "id": 1569,
     "date": "2026-09-30",
@@ -441,13 +450,6 @@
     "jackpot": 28624521500,
     "winners": 0,
     "pct": 43.4
-   },
-   {
-    "id": 1598,
-    "date": "2026-12-06",
-    "jackpot": 36187252500,
-    "winners": 0,
-    "pct": 51.1
    },
    {
     "id": 1599,
@@ -1183,9 +1185,9 @@
  },
  "popularity": {
   "mega": {
-   "draws": 1260,
+   "draws": 1261,
    "r": 0.16,
-   "validated": 0.919,
+   "validated": 0.92,
    "least": [
     34,
     20,
@@ -1261,8 +1263,8 @@
  "breakeven": {
   "mega": {
    "45": 30500000000.0,
-   "55": 40200000000.0,
-   "100": 84100000000.0
+   "55": 40300000000.0,
+   "100": 84200000000.0
   },
   "power": {
    "45": 87500000000.0,
@@ -1634,7 +1636,7 @@
  },
  "portfolio": {
   "start": "2026-11-02",
-  "week_used": 6,
+  "week_used": 2,
   "week_cap": 10,
   "spent": 260000,
   "returned": 20000,
@@ -2015,19 +2017,19 @@
   ]
  },
  "accuracy": {
-  "forecasts": 272,
+  "forecasts": 275,
   "start": "2026-11-03",
   "games": {
    "mega": {
-    "scored": 6,
-    "jackpot_error": 1.5,
-    "tickets_error": 3.4,
-    "scored_all": 15,
+    "scored": 5,
+    "jackpot_error": 1.1,
+    "tickets_error": 4.0,
+    "scored_all": 14,
     "jackpot_error_all": 0.9,
-    "tickets_error_all": 4.3,
-    "set_hits": 0.917,
+    "tickets_error_all": 4.7,
+    "set_hits": 1.1,
     "set_hits_expected": 0.8,
-    "sets": 12
+    "sets": 10
    },
    "power": {
     "scored": 6,
@@ -2090,7 +2092,7 @@
  },
  "filter_check": {
   "tickets": 113320,
-  "filter_win_pct": 1.88,
+  "filter_win_pct": 1.89,
   "random_win_pct": 1.84,
   "theory_win_pct": 1.85
  },
