@@ -1120,7 +1120,18 @@
     42
    ]
   ],
-  "status": "pending"
+  "status": "done",
+  "returned": 0,
+  "returned_baseline": 0,
+  "jackpot_hits": [],
+  "numbers": [
+   14,
+   26,
+   27,
+   29,
+   30,
+   39
+  ]
  },
  {
   "game": "power",
@@ -1130,6 +1141,50 @@
   "ev_pct": 39.0,
   "tickets": [],
   "baseline": [],
+  "status": "pending"
+ },
+ {
+  "game": "mega",
+  "id": 1600,
+  "date": "2026-12-09",
+  "verdict": "Chơi nhẹ",
+  "ev_pct": 54.8,
+  "tickets": [
+   [
+    1,
+    7,
+    20,
+    30,
+    33,
+    34
+   ],
+   [
+    18,
+    25,
+    30,
+    31,
+    34,
+    43
+   ]
+  ],
+  "baseline": [
+   [
+    6,
+    9,
+    11,
+    17,
+    28,
+    33
+   ],
+   [
+    1,
+    8,
+    10,
+    15,
+    17,
+    20
+   ]
+  ],
   "status": "pending"
  }
 ]
