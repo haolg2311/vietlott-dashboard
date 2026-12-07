@@ -5,6 +5,7 @@ Chạy bằng GitHub Actions nên không tốn token Claude. Chỉ thêm kỳ m�
 """
 import html
 import json
+import math
 import re
 import sys
 import time
@@ -18,6 +19,8 @@ AGENT = "Mozilla/5.0 (compatible; vietlott-dashboard/1.0)"
 SOURCES = {
     "mega": "https://xosodaiphat.com/xs-mega-xo-so-mega-645.html",
     "power": "https://xosodaiphat.com/xs-power-xo-so-power-655.html",
+    "mega_xskt": "https://xskt.com.vn/xsmega645",
+    "power_xskt": "https://xskt.com.vn/xspower",
     "lotto": ["https://xskt.com.vn/xslotto-5-35", "https://www.minhchinh.com/xo-so-dien-toan-lotto-535.html"],
 }
 
@@ -99,7 +102,7 @@ def complete(r):
     return bool(r.get("g3") or (r.get("winners") or {}).get("kk"))
 
 
-def merge(rows, found, floor):
+def merge(rows, found, floor, fix_recent=False):
     """Thêm kỳ mới đã đủ số liệu, và thay kỳ đang thiếu số liệu bằng bản đầy đủ. Không đụng kỳ đã đủ số liệu."""
     by_id = {r["id"]: r for r in rows}
     added = []
@@ -108,7 +111,9 @@ def merge(rows, found, floor):
             continue
         old = by_id.get(i)
         partial = old is not None and not complete(old)
-        if (old is None and i > floor) or partial:
+        changed = fix_recent and complete(r) and old is not None and i > floor - 6 and any(
+            old.get(k) != r.get(k) for k in ("numbers", "jackpot", "jackpot_winners", "g1", "g2", "g3"))
+        if (old is None and i > floor) or partial or changed:
             by_id[i] = r
             added.append(i)
     return [by_id[i] for i in sorted(by_id)], added
@@ -125,6 +130,59 @@ def fix_split(rows, keys=(("jackpot", "jackpot_winners"), ("jackpot2", "jackpot2
     return fixed
 
 
+def parse_xskt_game(t, game, today=None):
+    """Mega hoặc Power trên XSKT, nguồn thứ hai khi Xổ số Đại Phát chậm cập nhật số người trúng."""
+    today = today or date.today()
+    cell = r"([\d,]+) ([\d,]+)"
+    head = r"ngày (\d\d)/(\d\d)[^#]{0,40}#0*(\d+) Kết quả ((?:\d\d ){6})"
+    tail = r"Thống kê trúng giải Giải Trùng khớp Số người trúng Trị giá giải \(VNĐ\) "
+    if game == "mega":
+        pat = re.compile(head + tail + rf"J\.pot {cell} G\.1 {cell} G\.2 {cell} G\.3 {cell}")
+    else:
+        pat = re.compile(head + r"Số JP2 (\d\d) " + tail + rf"J\.pot {cell} Jpot2 {cell} G\.1 {cell} G\.2 {cell} G\.3 {cell}")
+    out = {}
+    for m in pat.finditer(t):
+        g = list(m.groups())
+        day, month, i = int(g.pop(0)), int(g.pop(0)), int(g.pop(0))
+        year = today.year - (1 if month > today.month + 1 else 0)
+        nums = [int(x) for x in g.pop(0).split()]
+        if game == "power":
+            nums.append(int(g.pop(0)))
+        v = [num(x) for x in g]
+        row = {"id": i, "date": date(year, month, day).isoformat(), "numbers": nums, "jackpot": v[1], "jackpot_winners": v[0]}
+        if game == "power":
+            row.update(jackpot2=v[3], jackpot2_winners=v[2])
+            v = v[4:]
+        else:
+            v = v[2:]
+        row.update(g1=v[0], g2=v[2], g3=v[4])
+        out[i] = row
+    return out
+
+
+def combine(*sources, ref=None):
+    """Gộp các nguồn theo kỳ, ưu tiên bản đã đủ số người trúng.
+
+    Hai nguồn đều đủ mà số người trúng giải Ba lệch nhau (một nguồn gõ nhầm) thì chọn bản gần với
+    mức của các kỳ trước (ref), vì số người trúng giải Ba giữa các kỳ liền nhau chỉ chênh vài chục phần trăm.
+    """
+    out = {}
+    for found in sources:
+        for i, r in found.items():
+            old = out.get(i)
+            if old is None or (not complete(old) and complete(r)):
+                out[i] = r
+            elif ref and complete(old) and complete(r) and old.get("g3") and r.get("g3") and old["g3"] != r["g3"]:
+                if abs(math.log(r["g3"] / ref)) < abs(math.log(old["g3"] / ref)):
+                    out[i] = r
+    return out
+
+
+def g3_ref(rows):
+    vals = sorted(r["g3"] for r in rows[-8:] if r.get("g3"))
+    return vals[len(vals) // 2] if vals else None
+
+
 def lotto_date(i):
     return (date(2025, 6, 29) + timedelta(days=(i - 1) // 2)).isoformat()
 
@@ -133,26 +191,35 @@ def main():
     report = {}
     jackpots = json.loads((DATA / "jackpots.json").read_text())
     for game, parser in (("mega", parse_mega), ("power", parse_power)):
+        reads, errors = [], []
+        for fn in (lambda: parser(text_of(SOURCES[game])), lambda: parse_xskt_game(text_of(SOURCES[game + "_xskt"]), game)):
+            try:
+                reads.append(fn())
+            except Exception as e:
+                errors.append(str(e)[:120])
+            time.sleep(2)
         try:
-            found = parser(text_of(SOURCES[game]))
+            found = combine(*reads, ref=g3_ref(jackpots[game]))
+            if not found:
+                raise RuntimeError("; ".join(errors) or "không đọc được nguồn")
             floor = jackpots[game][-1]["id"]
-            jackpots[game], added = merge(jackpots[game], found, floor)
-            report[game] = {"read": len(found), "added": added, "split_fixed": fix_split(jackpots[game])}
+            jackpots[game], added = merge(jackpots[game], found, floor, fix_recent=len(reads) == 2)
+            report[game] = {"read": len(found), "added": added, "split_fixed": fix_split(jackpots[game]), "errors": errors}
         except Exception as e:  # nguồn lỗi thì giữ nguyên dữ liệu, trang tự hiện cảnh báo
             report[game] = {"error": str(e)[:120]}
-        time.sleep(2)
     (DATA / "jackpots.json").write_text(json.dumps(jackpots, ensure_ascii=False, indent=1) + "\n")
 
     store = json.loads((DATA / "lotto.json").read_text())
     found = {}
     errors = []
+    reads = []
     for url, parser in zip(SOURCES["lotto"], (parse_xskt, parse_minhchinh)):
         try:
-            for i, r in parser(text_of(url)).items():
-                found.setdefault(i, r)
+            reads.append(parser(text_of(url)))
         except Exception as e:
             errors.append(str(e)[:120])
         time.sleep(2)
+    found = combine(*reads)
     floor = store["rows"][-1]["id"]
     for i, r in found.items():
         r["date"] = lotto_date(i)
