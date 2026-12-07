@@ -113,7 +113,8 @@ def merge(rows, found, floor, fix_recent=False):
         partial = old is not None and not complete(old)
         changed = fix_recent and complete(r) and old is not None and i > floor - 6 and any(
             old.get(k) != r.get(k) for k in ("numbers", "jackpot", "jackpot_winners", "g1", "g2", "g3"))
-        if (old is None and i > floor) or partial or changed:
+        gap = fix_recent and old is None and i > floor - 6 and complete(r)  # kỳ gần đây bị thiếu thì bổ sung
+        if (old is None and i > floor) or partial or changed or gap:
             by_id[i] = r
             added.append(i)
     return [by_id[i] for i in sorted(by_id)], added
@@ -183,6 +184,30 @@ def g3_ref(rows):
     return vals[len(vals) // 2] if vals else None
 
 
+DRAW_DAYS = {"mega": (2, 4, 6), "power": (1, 3, 5)}
+RAW_FILE = {"mega": "power645.jsonl", "power": "power655.jsonl"}
+
+
+def expected_id(game, day, anchor):
+    """Số kỳ đúng theo lịch quay: tính từ kỳ mốc (id, ngày) cộng số ngày quay ở giữa.
+
+    Nguồn đôi khi đăng sai số kỳ lúc mới cập nhật (lệch 1 kỳ), nên mọi kỳ mới phải khớp lịch mới nhận.
+    """
+    aid, aday = anchor
+    d, step = date.fromisoformat(aday), 1 if day >= aday else -1
+    end, n = date.fromisoformat(day), aid
+    while d != end:
+        d += timedelta(days=step)
+        if d.weekday() in DRAW_DAYS[game]:
+            n += step
+    return n if end.weekday() in DRAW_DAYS[game] else None
+
+
+def raw_anchor(game):
+    last = json.loads((DATA / "raw" / RAW_FILE[game]).read_text().splitlines()[-1])
+    return int(last["id"]), last["date"]
+
+
 def lotto_date(i):
     return (date(2025, 6, 29) + timedelta(days=(i - 1) // 2)).isoformat()
 
@@ -199,12 +224,18 @@ def main():
                 errors.append(str(e)[:120])
             time.sleep(2)
         try:
+            anchor = raw_anchor(game)
+            ok = lambda r: r.get("date") and expected_id(game, r["date"], anchor) == r["id"]
+            reads = [{i: r for i, r in found.items() if ok(r)} for found in reads]
+            bad = [r["id"] for r in jackpots[game] if r["id"] > anchor[0] - 6 and not ok(r)]
+            jackpots[game] = [r for r in jackpots[game] if r["id"] not in bad]  # bỏ kỳ đã ghi sai số kỳ
             found = combine(*reads, ref=g3_ref(jackpots[game]))
             if not found:
                 raise RuntimeError("; ".join(errors) or "không đọc được nguồn")
             floor = jackpots[game][-1]["id"]
             jackpots[game], added = merge(jackpots[game], found, floor, fix_recent=len(reads) == 2)
-            report[game] = {"read": len(found), "added": added, "split_fixed": fix_split(jackpots[game]), "errors": errors}
+            report[game] = {"read": len(found), "added": added, "split_fixed": fix_split(jackpots[game]), "errors": errors,
+                            "wrong_id_removed": bad}
         except Exception as e:  # nguồn lỗi thì giữ nguyên dữ liệu, trang tự hiện cảnh báo
             report[game] = {"error": str(e)[:120]}
     (DATA / "jackpots.json").write_text(json.dumps(jackpots, ensure_ascii=False, indent=1) + "\n")
