@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T21:36+07:00",
- "today": "2026-12-07",
- "weekday": "Thứ 2",
+ "generated_at": "2026-12-08T07:02+07:00",
+ "today": "2026-12-08",
+ "weekday": "Thứ 3",
  "commentary": {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "normal",
   "headline": "Mega 6/45 kỳ 1599 đáng cân nhắc.",
   "paragraphs": [
@@ -1991,7 +1991,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 280,
+  "forecasts": 283,
   "start": "2026-11-03",
   "games": {
    "mega": {
