@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09T21:36+07:00",
- "today": "2026-12-09",
- "weekday": "Thứ 4",
+ "generated_at": "2026-12-10T06:43+07:00",
+ "today": "2026-12-10",
+ "weekday": "Thứ 5",
  "commentary": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "normal",
   "headline": "Mega 6/45 kỳ 1600 đáng cân nhắc.",
   "paragraphs": [
@@ -2016,7 +2016,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 296,
+  "forecasts": 299,
   "start": "2026-11-03",
   "games": {
    "mega": {
