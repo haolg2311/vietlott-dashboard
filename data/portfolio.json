@@ -1240,7 +1240,19 @@
   "ev_pct": 41.5,
   "tickets": [],
   "baseline": [],
-  "status": "pending"
+  "status": "done",
+  "returned": 0,
+  "returned_baseline": 0,
+  "jackpot_hits": [],
+  "numbers": [
+   3,
+   17,
+   39,
+   41,
+   42,
+   43,
+   49
+  ]
  },
  {
   "game": "mega",
@@ -1332,6 +1344,16 @@
     43
    ]
   ],
+  "status": "pending"
+ },
+ {
+  "game": "power",
+  "id": 1437,
+  "date": "2026-12-15",
+  "verdict": "Nghỉ",
+  "ev_pct": 43.2,
+  "tickets": [],
+  "baseline": [],
   "status": "pending"
  }
 ]
