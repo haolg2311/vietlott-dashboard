@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T21:36+07:00",
- "today": "2026-12-13",
- "weekday": "Chủ nhật",
+ "generated_at": "2026-12-14T06:07+07:00",
+ "today": "2026-12-14",
+ "weekday": "Thứ 2",
  "commentary": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "status": "armed",
   "headline": "Lotto 5/35 đang tiến gần kỳ chia giải.",
   "paragraphs": [
@@ -1610,7 +1610,7 @@
  },
  "portfolio": {
   "start": "2026-11-02",
-  "week_used": 7,
+  "week_used": 0,
   "week_cap": 10,
   "spent": 330000,
   "returned": 20000,
@@ -2074,7 +2074,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 329,
+  "forecasts": 332,
   "start": "2026-11-03",
   "games": {
    "mega": {
