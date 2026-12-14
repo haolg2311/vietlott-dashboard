@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-14T19:16+07:00",
+ "generated_at": "2026-12-14T21:36+07:00",
  "today": "2026-12-14",
  "weekday": "Thứ 2",
  "commentary": {
   "date": "2026-12-14",
-  "status": "rolldown",
-  "headline": "Hôm nay có thể có kỳ chia giải Lotto 5/35.",
+  "status": "normal",
+  "headline": "Các kỳ tới đều chấm Nghỉ.",
   "paragraphs": [
-   "Lotto 5/35 kỳ 1068 quay lúc 21h hôm nay, vé dừng bán 20h30. Kỳ này chỉ chia giải nếu không có người trúng Độc đắc, khả năng có người trúng khoảng 51–53%. Giá trị vé ước tính 9.371đ–9.751đ. Nếu mua 10 vé, khả năng thu về từ 100.000đ trở lên khoảng 7%. Giá trị vé 10.000đ: Mega 6/45 kỳ 1602 2.840đ, Power 6/55 kỳ 1437 4.298đ, Lotto 5/35 kỳ 1068 9.521đ."
+   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1602 2.840đ, Power 6/55 kỳ 1437 4.298đ, Lotto 5/35 kỳ 1069 3.145đ. Mega 6/45 và Power 6/55 chuyển sang Chơi nhẹ khi giá trị vé đạt 45% giá vé, Lotto 5/35 chỉ được cân nhắc ở kỳ chia giải."
   ]
  },
  "warnings": [],
@@ -16,78 +16,78 @@
   {
    "game": "lotto",
    "name": "Lotto 5/35",
-   "id": 1068,
-   "date": "2026-12-14",
-   "slot": "21h",
-   "weekday": "Thứ 2",
-   "jackpot": 24220000000.0,
+   "id": 1069,
+   "date": "2026-12-15",
+   "slot": "13h",
+   "weekday": "Thứ 3",
+   "jackpot": 6240000000.0,
    "jackpot2": 0,
-   "tickets_est": 2880000.0,
+   "tickets_est": 172000.0,
    "ev": {
     "fixed": 1734,
-    "jackpot": 7786,
+    "jackpot": 1411,
     "jackpot2": 0,
-    "total": 9521,
-    "pct": 95.2
+    "total": 3145,
+    "pct": 31.5
    },
    "verdict": "Nghỉ",
    "tickets": 0,
    "sets": [
     [
-     1,
-     6,
-     8,
-     15,
-     16,
-     10
+     4,
+     26,
+     32,
+     34,
+     35,
+     9
     ],
     [
-     2,
-     14,
-     22,
-     32,
-     35,
-     5
+     1,
+     4,
+     5,
+     11,
+     12,
+     10
     ]
    ],
-   "crowd": 0.897,
-   "status": "rolldown",
-   "current_jackpot": 14114135000,
+   "crowd": 0.892,
+   "status": "normal",
+   "current_jackpot": 6000000000.0,
    "trigger": 12000000000.0,
-   "draws_to": 0,
+   "draws_to": 21,
    "target": {
-    "id": 1068,
-    "date": "2026-12-14",
-    "weekday": "Thứ 2",
-    "jackpot": 24220000000.0,
-    "tickets": 2880000.0,
+    "id": 1092,
+    "date": "2026-12-26",
+    "weekday": "Thứ 7",
+    "jackpot": 25150000000.0,
+    "tickets": 2750000.0,
     "ev": {
-     "share": 7786,
+     "share": 8488,
      "fixed": 1734,
-     "total": 9521,
-     "pct": 95.2,
-     "hit_pct": 52
+     "total": 10223,
+     "pct": 102.2,
+     "hit_pct": 51
     },
-    "jackpot_low": 23750000000.0,
-    "jackpot_high": 24560000000.0,
-    "tickets_low": 2750000.0,
-    "tickets_high": 2980000.0,
-    "ev_low": 9371,
-    "ev_high": 9751,
-    "pct_low": 93.7,
-    "pct_high": 97.5,
-    "hit_low": 51,
-    "hit_high": 53,
-    "back10": 7.0,
-    "pre": 14114000000,
-    "per_ticket": 3504,
+    "jackpot_low": 23180000000.0,
+    "jackpot_high": 25640000000.0,
+    "tickets_low": 2200000.0,
+    "tickets_high": 2880000.0,
+    "ev_low": 9973,
+    "ev_high": 11565,
+    "pct_low": 99.7,
+    "pct_high": 115.7,
+    "hit_low": 43,
+    "hit_high": 52,
+    "back10": 7.2,
+    "pre": 15340000000.0,
+    "per_ticket": 3569,
     "basis": [
-     948,
      988,
-     1004
+     1004,
+     1068
     ],
-    "crowd": 0.897,
-    "ev_quiet": 9974
+    "crowd": 0.892,
+    "ev_quiet": 10744
    }
   },
   {
@@ -203,20 +203,20 @@
    "jackpot_winners": 0
   },
   "lotto": {
-   "id": 1067,
+   "id": 1068,
    "date": "2026-12-14",
    "weekday": "Thứ 2",
    "main": [
-    1,
+    2,
+    3,
     14,
-    16,
-    30,
-    31
+    25,
+    27
    ],
    "extra": [
-    5
+    11
    ],
-   "jackpot": 14114135000,
+   "jackpot": 22782032500,
    "jackpot_winners": 0
   }
  },
@@ -863,6 +863,15 @@
    "tickets": 2750000.0,
    "winners": 1,
    "pct": 104.9
+  },
+  {
+   "id": 1068,
+   "date": "2026-12-14",
+   "jackpot": 22782032500,
+   "tickets": 2240000.0,
+   "basis": "Suy từ số giải Khuyến khích",
+   "winners": 0,
+   "pct": 112.1
   }
  ],
  "rolldown_days": [
@@ -1140,6 +1149,17 @@
    "rolled": false,
    "jackpot_winners": 1,
    "value_pct": 104.9
+  },
+  {
+   "id": 1068,
+   "date": "2026-12-14",
+   "pre": 14114135000,
+   "jackpot": 22782032500,
+   "tickets": 2197000.0,
+   "per_ticket": 3946,
+   "rolled": true,
+   "jackpot_winners": 0,
+   "value_pct": 114.0
   }
  ],
  "lotto_fixed": 1734,
@@ -1209,7 +1229,7 @@
    ]
   },
   "lotto": {
-   "draws": 1066,
+   "draws": 1067,
    "r": 0.32,
    "validated": 0.892,
    "least": [
@@ -1219,16 +1239,16 @@
     29,
     33,
     22,
-    16,
-    14
+    14,
+    16
    ],
    "most": [
     9,
     20,
     8,
     25,
-    27,
     7,
+    27,
     10,
     19
    ]
@@ -1508,18 +1528,18 @@
    }
   },
   "lotto": {
-   "draws": 1067,
+   "draws": 1068,
    "first_id": 1,
-   "last_id": 1067,
+   "last_id": 1068,
    "first_date": "2025-06-29",
-   "chi2": 59.0,
+   "chi2": 59.1,
    "df": 34,
    "p": 0.005,
-   "expected_count": 152.4,
+   "expected_count": 152.6,
    "counts": [
     153,
+    144,
     143,
-    142,
     135,
     133,
     146,
@@ -1530,7 +1550,7 @@
     160,
     124,
     163,
-    166,
+    167,
     166,
     136,
     142,
@@ -1541,9 +1561,9 @@
     174,
     158,
     130,
-    151,
+    152,
     156,
-    163,
+    164,
     170,
     147,
     160,
@@ -1554,57 +1574,57 @@
     152
    ],
    "z": [
-    0.05,
-    -0.82,
-    -0.91,
-    -1.52,
-    -1.7,
-    -0.56,
-    0.49,
-    0.31,
-    -1.0,
-    2.41,
-    0.66,
-    -2.49,
-    0.92,
-    1.19,
-    1.19,
-    -1.44,
-    -0.91,
-    -0.04,
-    0.49,
-    1.89,
-    -1.17,
-    1.89,
-    0.49,
-    -1.96,
-    -0.12,
-    0.31,
-    0.92,
-    1.54,
-    -0.47,
-    0.66,
-    -1.96,
-    -1.87,
-    1.1,
-    2.5,
-    -0.04
+    0.04,
+    -0.75,
+    -0.84,
+    -1.54,
+    -1.71,
+    -0.57,
+    0.47,
+    0.3,
+    -1.01,
+    2.4,
+    0.65,
+    -2.5,
+    0.91,
+    1.26,
+    1.17,
+    -1.45,
+    -0.92,
+    -0.05,
+    0.47,
+    1.87,
+    -1.19,
+    1.87,
+    0.47,
+    -1.97,
+    -0.05,
+    0.3,
+    1.0,
+    1.52,
+    -0.49,
+    0.65,
+    -1.97,
+    -1.89,
+    1.09,
+    2.49,
+    -0.05
    ],
-   "outside": 3,
+   "outside": 5,
    "outside_expected": 1.8,
    "hot": {
     "mean": 0.714,
     "expected": 0.714,
-    "z": -0.03,
-    "p": 0.976,
-    "draws": 1037
+    "z": -0.02,
+    "p": 0.986,
+    "draws": 1038
    },
    "cold": {
-    "mean": 0.696,
+    "mean": 0.697,
     "expected": 0.714,
-    "z": -0.79,
-    "p": 0.429,
-    "draws": 1037
+    "z": -0.78,
+    "p": 0.436,
+    "draws": 1038
    }
   }
  },
@@ -2074,7 +2094,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 336,
+  "forecasts": 337,
   "start": "2026-11-03",
   "games": {
    "mega": {
@@ -2100,15 +2120,15 @@
     "sets": 18
    },
    "lotto": {
-    "scored": 40,
+    "scored": 41,
     "jackpot_error": 1.4,
-    "tickets_error": 12.6,
-    "scored_all": 81,
+    "tickets_error": 13.2,
+    "scored_all": 82,
     "jackpot_error_all": 1.4,
-    "tickets_error_all": 16.8,
-    "set_hits": 0.7,
+    "tickets_error_all": 17.2,
+    "set_hits": 0.707,
     "set_hits_expected": 0.714,
-    "sets": 80
+    "sets": 82
    }
   },
   "since": "2026-11-24",
@@ -2140,11 +2160,25 @@
     "ev": 10490,
     "rolled": false,
     "verdict": "Chơi"
+   },
+   {
+    "id": 1068,
+    "date": "2026-12-14",
+    "jackpot_est": 24220000000.0,
+    "jackpot": 22782032500,
+    "tickets_est": 2880000.0,
+    "tickets": 2197000.0,
+    "ev_est": 9521,
+    "ev_low": 9371,
+    "ev_high": 9751,
+    "ev": 11400,
+    "rolled": true,
+    "verdict": "Nghỉ"
    }
   ],
   "target_miss": {
-   "median": null,
-   "count": 0
+   "median": 4.0,
+   "count": 20
   }
  },
  "filter_check": {
