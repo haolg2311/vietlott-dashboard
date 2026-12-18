@@ -5,7 +5,7 @@
  "tests": 13,
  "games": {
   "mega": {
-   "draws": 1405,
+   "draws": 1406,
    "tested": 703,
    "expected": 0.8,
    "p3": 2.38,
@@ -13,8 +13,8 @@
     {
      "name": "Số nóng (10 kỳ)",
      "n": 703,
-     "mean": 0.798,
-     "z": -0.07,
+     "mean": 0.797,
+     "z": -0.12,
      "hit3": 1.42
     },
     {
@@ -41,15 +41,15 @@
     {
      "name": "Số lạnh (100 kỳ)",
      "n": 703,
-     "mean": 0.835,
-     "z": 1.18,
+     "mean": 0.834,
+     "z": 1.14,
      "hit3": 2.13
     },
     {
      "name": "Số lâu chưa ra (gan)",
      "n": 703,
-     "mean": 0.817,
-     "z": 0.56,
+     "mean": 0.818,
+     "z": 0.61,
      "hit3": 2.28
     },
     {
@@ -69,23 +69,23 @@
     {
      "name": "Chuỗi Markov",
      "n": 703,
-     "mean": 0.741,
-     "z": -1.99,
+     "mean": 0.74,
+     "z": -2.04,
      "hit3": 2.84
     },
     {
      "name": "Học máy: hồi quy logistic",
      "n": 703,
-     "mean": 0.788,
-     "z": -0.4,
+     "mean": 0.794,
+     "z": -0.21,
      "hit3": 1.99
     },
     {
      "name": "Học máy: gradient boosting",
      "n": 703,
-     "mean": 0.768,
-     "z": -1.08,
-     "hit3": 1.71
+     "mean": 0.784,
+     "z": -0.55,
+     "hit3": 2.28
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
@@ -210,7 +210,7 @@
     }
    ],
    "adopt": [],
-   "best_z": 1.18
+   "best_z": 1.14
   },
   "power": {
    "draws": 1438,
