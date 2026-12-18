@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18T21:23+07:00",
- "today": "2026-12-18",
- "weekday": "Thứ 6",
+ "generated_at": "2026-12-19T02:15+07:00",
+ "today": "2026-12-19",
+ "weekday": "Thứ 7",
  "commentary": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "normal",
   "headline": "Power 6/55 kỳ 1439 đáng cân nhắc.",
   "paragraphs": [
@@ -2698,7 +2698,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 365,
+  "forecasts": 368,
   "start": "2026-11-03",
   "games": {
    "mega": {
