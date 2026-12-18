@@ -329,6 +329,36 @@ def pick_quiet(rng, game, count):
     return [list(c) for c in chosen]
 
 
+LOTTO_HOT_SHARE = 0.25
+
+
+def lotto_freq(upto=None):
+    """Tần suất ra của từng số Lotto, co về mức đều bằng 200 kỳ ảo. Chỉ dùng các kỳ có id < upto."""
+    rows = {int(i): r for i, r in json.loads((DATA / "lotto_history.json").read_text()).items()} if (DATA / "lotto_history.json").exists() else {}
+    rows.update({r["id"]: r for r in json.loads((DATA / "lotto.json").read_text())["rows"]})
+    draws = [rows[i]["numbers"][:5] for i in sorted(rows) if upto is None or i < upto]
+    cnt = np.zeros(35)
+    for d in draws:
+        cnt[[n - 1 for n in d]] += 1
+    return (cnt + 200 * 5 / 35) / (len(draws) + 200), len(draws)
+
+
+def pick_lotto_trial(rng, count, upto=None, hot_share=LOTTO_HOT_SHARE):
+    """Thử nghiệm: trong 4.000 bộ thử, giữ 25% bộ có số ra nhiều nhất, rồi lấy nhóm ít người chọn, các vé trải số (trùng nhau tối đa 1 số)."""
+    p, _ = lotto_freq(upto)
+    cands = list({tuple(sorted(rng.sample(range(1, 36), 5))) for _ in range(4000)})
+    cands.sort(key=lambda c: -sum(math.log(p[n - 1]) for n in c))
+    hot = sorted(cands[:int(len(cands) * hot_share)], key=lambda c: crowd_factor("lotto", c))
+    top = hot[:max(count * 6, len(hot) * 2 // 5)]
+    rng.shuffle(top)
+    chosen = []
+    for limit in (1, 2, 5):
+        for c in top:
+            if len(chosen) < count and c not in chosen and all(len(set(c) & set(x)) <= limit for x in chosen):
+                chosen.append(c)
+    return [list(c) + [rng.randint(1, 12)] for c in chosen]
+
+
 def pick_random(rng, pool):
     return sorted(rng.sample(range(1, pool + 1), 6))
 
@@ -543,8 +573,11 @@ def rolldown_days(rows, store):
 
 
 def rolldown_forecast(pre, days):
-    """Ước tính kỳ chia giải từ 3 kỳ chia giải gần nhất: vé bán thấp, giữa, cao và phần mỗi vé cộng vào Độc đắc."""
-    recent = days[-3:]
+    """Ước tính kỳ chia giải từ 8 kỳ chia giải gần nhất: vé bán thấp, giữa, cao và phần mỗi vé cộng vào Độc đắc.
+
+    Dùng 8 kỳ vì vé bán ngày chia giải dao động mạnh (2,2–3,3 triệu vé năm 2026); 3 kỳ cho khoảng quá hẹp.
+    """
+    recent = days[-8:]
     sold = sorted(x["tickets"] for x in recent) or [2.8e6]
     adds = [x["per_ticket"] for x in recent if x["per_ticket"]]
     add = mean(adds) if adds else 3400
@@ -760,7 +793,7 @@ def lotto_block(draws, store, warnings, today):
     else:
         label, count = "Nghỉ", 0
     rng = seeded("set", "lotto", next_id)
-    sets = pick_quiet(rng, "lotto", max(count, LIGHT_TICKETS))
+    sets = pick_lotto_trial(rng, max(count, LIGHT_TICKETS), next_id)
     crowd = mean(crowd_factor("lotto", x[:5]) for x in sets)
     target["crowd"] = round(crowd, 3)
     target["ev_quiet"] = rolldown_ahead(target["jackpot"], target["tickets"], crowd)["total"]
@@ -773,7 +806,7 @@ def lotto_block(draws, store, warnings, today):
         "game": "lotto", "name": LOTTO["name"], "id": next_id, "date": next_day.isoformat(), "slot": next_slot,
         "weekday": WEEKDAYS[next_day.weekday()], "jackpot": target["jackpot"] if is_rolldown else round(jackpot + step, -6), "jackpot2": 0,
         "tickets_est": target["tickets"] if is_rolldown else round(tickets, -3), "ev": ev, "verdict": label, "tickets": count, "sets": sets,
-        "crowd": round(crowd, 3),
+        "crowd": round(crowd, 3), "trial": True,
         "status": status, "current_jackpot": jackpot, "trigger": LOTTO["trigger"], "draws_to": draws_to,
         "target": {"id": target_id, "date": target_day.isoformat(), "weekday": WEEKDAYS[target_day.weekday()], **target},
         "rolldown_days": days_seen, "rolldowns": book, "rows": rows, "latest": latest,
@@ -1098,6 +1131,7 @@ def main():
         "popularity": {g: {"draws": m["draws"], "r": m["r"], "validated": m["validated"], "least": [i + 1 for i in np.argsort(m["w"])[:8].tolist()],
                            "most": [i + 1 for i in np.argsort(m["w"])[-8:][::-1].tolist()]}
                        for g in POP_SHAPE if (m := popularity(g))},
+        "algo_lab": json.loads((DATA / "algo_lab.json").read_text()) if (DATA / "algo_lab.json").exists() else None,
         "breakeven": be, "tests": tests, "portfolio": portfolio, "accuracy": accuracy, "filter_check": filter_check(all_draws),
         "rules": {"ticket": TICKET, "play_pct": PLAY_PCT, "light_pct": LIGHT_PCT, "play_tickets": PLAY_TICKETS,
                   "light_tickets": LIGHT_TICKETS, "week_tickets": WEEK_TICKETS, "hot_window": HOT_WINDOW},

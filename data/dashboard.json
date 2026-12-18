@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T07:59+07:00",
+ "generated_at": "2026-12-18T10:32+07:00",
  "today": "2026-12-18",
  "weekday": "Thứ 6",
  "commentary": {
@@ -34,23 +34,24 @@
    "tickets": 0,
    "sets": [
     [
-     1,
-     4,
-     16,
-     32,
+     15,
+     18,
+     19,
+     28,
      35,
-     7
+     5
     ],
     [
-     1,
-     7,
-     13,
+     3,
+     6,
      14,
-     30,
-     3
+     19,
+     22,
+     5
     ]
    ],
-   "crowd": 0.888,
+   "crowd": 0.974,
+   "trial": true,
    "status": "normal",
    "current_jackpot": 7093895000,
    "trigger": 12000000000.0,
@@ -59,35 +60,40 @@
     "id": 1088,
     "date": "2026-12-24",
     "weekday": "Thứ 5",
-    "jackpot": 23050000000.0,
-    "tickets": 2750000.0,
+    "jackpot": 23760000000.0,
+    "tickets": 2930000.0,
     "ev": {
-     "share": 7781,
+     "share": 7512,
      "fixed": 1734,
-     "total": 9515,
-     "pct": 95.1,
-     "hit_pct": 51
+     "total": 9247,
+     "pct": 92.5,
+     "hit_pct": 53
     },
-    "jackpot_low": 21080000000.0,
-    "jackpot_high": 23530000000.0,
+    "jackpot_low": 21120000000.0,
+    "jackpot_high": 25120000000.0,
     "tickets_low": 2200000.0,
-    "tickets_high": 2880000.0,
-    "ev_low": 9299,
-    "ev_high": 10676,
-    "pct_low": 93.0,
-    "pct_high": 106.8,
+    "tickets_high": 3310000.0,
+    "ev_low": 8750,
+    "ev_high": 10695,
+    "pct_low": 87.5,
+    "pct_high": 107.0,
     "hit_low": 43,
-    "hit_high": 52,
-    "back10": 7.2,
+    "hit_high": 57,
+    "back10": 7.0,
     "pre": 13235000000.0,
-    "per_ticket": 3569,
+    "per_ticket": 3589,
     "basis": [
+     734,
+     806,
+     874,
+     932,
+     948,
      988,
      1004,
      1068
     ],
-    "crowd": 0.888,
-    "ev_quiet": 10015
+    "crowd": 0.974,
+    "ev_quiet": 9352
    }
   },
   {
@@ -1252,6 +1258,638 @@
     27,
     19
    ]
+  }
+ },
+ "algo_lab": {
+  "forward_since": "2026-12-19",
+  "adopt_z": 3.0,
+  "adopt_n": 100,
+  "tests": 13,
+  "games": {
+   "mega": {
+    "draws": 1405,
+    "tested": 703,
+    "expected": 0.8,
+    "p3": 2.38,
+    "backtest": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 703,
+      "mean": 0.798,
+      "z": -0.07,
+      "hit3": 1.42
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 703,
+      "mean": 0.792,
+      "z": -0.26,
+      "hit3": 1.71
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 703,
+      "mean": 0.797,
+      "z": -0.12,
+      "hit3": 2.13
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 703,
+      "mean": 0.778,
+      "z": -0.74,
+      "hit3": 2.7
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 703,
+      "mean": 0.835,
+      "z": 1.18,
+      "hit3": 2.13
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 703,
+      "mean": 0.817,
+      "z": 0.56,
+      "hit3": 2.28
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 703,
+      "mean": 0.809,
+      "z": 0.32,
+      "hit3": 1.99
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 703,
+      "mean": 0.817,
+      "z": 0.56,
+      "hit3": 1.99
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 703,
+      "mean": 0.741,
+      "z": -1.99,
+      "hit3": 2.84
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 703,
+      "mean": 0.788,
+      "z": -0.4,
+      "hit3": 1.99
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 703,
+      "mean": 0.768,
+      "z": -1.08,
+      "hit3": 1.71
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 703,
+      "mean": 0.809,
+      "z": 0.32,
+      "hit3": 2.13
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 703,
+      "mean": 0.829,
+      "z": 0.99,
+      "hit3": 2.84
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 703,
+      "mean": 0.757,
+      "z": -1.46,
+      "hit3": 1.85
+     }
+    ],
+    "forward": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     }
+    ],
+    "adopt": [],
+    "best_z": 1.18
+   },
+   "power": {
+    "draws": 1438,
+    "tested": 719,
+    "expected": 0.655,
+    "p3": 1.33,
+    "backtest": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 719,
+      "mean": 0.633,
+      "z": -0.8,
+      "hit3": 0.97
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 719,
+      "mean": 0.656,
+      "z": 0.07,
+      "hit3": 1.53
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 719,
+      "mean": 0.643,
+      "z": -0.44,
+      "hit3": 1.11
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 719,
+      "mean": 0.637,
+      "z": -0.65,
+      "hit3": 1.25
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 719,
+      "mean": 0.647,
+      "z": -0.29,
+      "hit3": 0.97
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 719,
+      "mean": 0.64,
+      "z": -0.54,
+      "hit3": 1.39
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 719,
+      "mean": 0.644,
+      "z": -0.39,
+      "hit3": 1.11
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 719,
+      "mean": 0.647,
+      "z": -0.29,
+      "hit3": 1.11
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 719,
+      "mean": 0.629,
+      "z": -0.95,
+      "hit3": 0.97
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 719,
+      "mean": 0.601,
+      "z": -1.98,
+      "hit3": 0.97
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 719,
+      "mean": 0.675,
+      "z": 0.74,
+      "hit3": 2.09
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 719,
+      "mean": 0.656,
+      "z": 0.07,
+      "hit3": 1.25
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 719,
+      "mean": 0.669,
+      "z": 0.53,
+      "hit3": 1.67
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 719,
+      "mean": 0.62,
+      "z": -1.26,
+      "hit3": 0.83
+     }
+    ],
+    "forward": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     }
+    ],
+    "adopt": [],
+    "best_z": 0.74
+   },
+   "lotto": {
+    "draws": 1073,
+    "tested": 537,
+    "expected": 0.714,
+    "p3": 1.39,
+    "backtest": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 537,
+      "mean": 0.754,
+      "z": 1.26,
+      "hit3": 1.86
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 537,
+      "mean": 0.739,
+      "z": 0.79,
+      "hit3": 2.23
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 537,
+      "mean": 0.708,
+      "z": -0.21,
+      "hit3": 0.74
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 537,
+      "mean": 0.778,
+      "z": 2.02,
+      "hit3": 1.49
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 537,
+      "mean": 0.695,
+      "z": -0.62,
+      "hit3": 1.3
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 537,
+      "mean": 0.717,
+      "z": 0.08,
+      "hit3": 1.12
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 537,
+      "mean": 0.685,
+      "z": -0.91,
+      "hit3": 1.68
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 537,
+      "mean": 0.689,
+      "z": -0.8,
+      "hit3": 1.86
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 537,
+      "mean": 0.78,
+      "z": 2.08,
+      "hit3": 0.74
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 537,
+      "mean": 0.655,
+      "z": -1.85,
+      "hit3": 0.74
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 537,
+      "mean": 0.67,
+      "z": -1.38,
+      "hit3": 1.3
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 537,
+      "mean": 0.7,
+      "z": -0.44,
+      "hit3": 1.12
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 537,
+      "mean": 0.786,
+      "z": 2.26,
+      "hit3": 3.17
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 537,
+      "mean": 0.724,
+      "z": 0.32,
+      "hit3": 1.12
+     }
+    ],
+    "forward": [
+     {
+      "name": "Số nóng (10 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (30 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng (toàn bộ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lạnh (100 kỳ)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số lâu chưa ra (gan)",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Lặp số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Hay đi cùng số kỳ trước",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chuỗi Markov",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: hồi quy logistic",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Học máy: gradient boosting",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số nóng trong khối 100 kỳ hiện tại",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     },
+     {
+      "name": "Chọn ngẫu nhiên",
+      "n": 0,
+      "mean": null,
+      "z": null,
+      "hit3": null
+     }
+    ],
+    "adopt": [],
+    "best_z": 2.26
+   }
   }
  },
  "breakeven": {
