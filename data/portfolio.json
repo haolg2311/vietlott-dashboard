@@ -1485,7 +1485,19 @@
     53
    ]
   ],
-  "status": "pending"
+  "status": "done",
+  "returned": 0,
+  "returned_baseline": 50000.0,
+  "jackpot_hits": [],
+  "numbers": [
+   2,
+   6,
+   9,
+   10,
+   27,
+   51,
+   14
+  ]
  },
  {
   "game": "mega",
@@ -1495,6 +1507,50 @@
   "ev_pct": 32.2,
   "tickets": [],
   "baseline": [],
+  "status": "pending"
+ },
+ {
+  "game": "power",
+  "id": 1440,
+  "date": "2026-12-22",
+  "verdict": "Chơi nhẹ",
+  "ev_pct": 48.1,
+  "tickets": [
+   [
+    2,
+    20,
+    47,
+    48,
+    54,
+    55
+   ],
+   [
+    18,
+    24,
+    40,
+    44,
+    49,
+    54
+   ]
+  ],
+  "baseline": [
+   [
+    6,
+    16,
+    24,
+    33,
+    35,
+    40
+   ],
+   [
+    1,
+    9,
+    19,
+    34,
+    40,
+    41
+   ]
+  ],
   "status": "pending"
  }
 ]
