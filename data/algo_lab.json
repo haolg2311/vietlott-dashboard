@@ -5,208 +5,208 @@
  "tests": 13,
  "games": {
   "mega": {
-   "draws": 1406,
-   "tested": 703,
+   "draws": 1407,
+   "tested": 704,
    "expected": 0.8,
    "p3": 2.38,
    "backtest": [
     {
      "name": "Số nóng (10 kỳ)",
-     "n": 703,
+     "n": 704,
      "mean": 0.797,
-     "z": -0.12,
+     "z": -0.11,
      "hit3": 1.42
     },
     {
      "name": "Số nóng (30 kỳ)",
-     "n": 703,
-     "mean": 0.792,
-     "z": -0.26,
-     "hit3": 1.71
+     "n": 704,
+     "mean": 0.793,
+     "z": -0.25,
+     "hit3": 1.7
     },
     {
      "name": "Số nóng (100 kỳ)",
-     "n": 703,
+     "n": 704,
      "mean": 0.797,
-     "z": -0.12,
+     "z": -0.11,
      "hit3": 2.13
     },
     {
      "name": "Số nóng (toàn bộ)",
-     "n": 703,
-     "mean": 0.778,
-     "z": -0.74,
+     "n": 704,
+     "mean": 0.777,
+     "z": -0.78,
      "hit3": 2.7
     },
     {
      "name": "Số lạnh (100 kỳ)",
-     "n": 703,
+     "n": 704,
      "mean": 0.834,
      "z": 1.14,
      "hit3": 2.13
     },
     {
      "name": "Số lâu chưa ra (gan)",
-     "n": 703,
-     "mean": 0.818,
-     "z": 0.61,
-     "hit3": 2.28
+     "n": 704,
+     "mean": 0.817,
+     "z": 0.57,
+     "hit3": 2.27
     },
     {
      "name": "Lặp số kỳ trước",
-     "n": 703,
-     "mean": 0.809,
-     "z": 0.32,
+     "n": 704,
+     "mean": 0.808,
+     "z": 0.28,
      "hit3": 1.99
     },
     {
      "name": "Hay đi cùng số kỳ trước",
-     "n": 703,
-     "mean": 0.817,
-     "z": 0.56,
+     "n": 704,
+     "mean": 0.815,
+     "z": 0.52,
      "hit3": 1.99
     },
     {
      "name": "Chuỗi Markov",
-     "n": 703,
-     "mean": 0.74,
-     "z": -2.04,
+     "n": 704,
+     "mean": 0.739,
+     "z": -2.08,
      "hit3": 2.84
     },
     {
      "name": "Học máy: hồi quy logistic",
-     "n": 703,
-     "mean": 0.794,
-     "z": -0.21,
+     "n": 704,
+     "mean": 0.793,
+     "z": -0.25,
      "hit3": 1.99
     },
     {
      "name": "Học máy: gradient boosting",
-     "n": 703,
-     "mean": 0.784,
-     "z": -0.55,
-     "hit3": 2.28
+     "n": 704,
+     "mean": 0.783,
+     "z": -0.59,
+     "hit3": 2.27
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
-     "n": 703,
-     "mean": 0.809,
-     "z": 0.32,
+     "n": 704,
+     "mean": 0.81,
+     "z": 0.33,
      "hit3": 2.13
     },
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
-     "n": 703,
-     "mean": 0.829,
-     "z": 0.99,
+     "n": 704,
+     "mean": 0.828,
+     "z": 0.95,
      "hit3": 2.84
     },
     {
      "name": "Chọn ngẫu nhiên",
-     "n": 703,
+     "n": 704,
      "mean": 0.757,
-     "z": -1.46,
+     "z": -1.45,
      "hit3": 1.85
     }
    ],
    "forward": [
     {
      "name": "Số nóng (10 kỳ)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     },
     {
      "name": "Số nóng (30 kỳ)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     },
     {
      "name": "Số nóng (100 kỳ)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     },
     {
      "name": "Số nóng (toàn bộ)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Số lạnh (100 kỳ)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     },
     {
      "name": "Số lâu chưa ra (gan)",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Lặp số kỳ trước",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Hay đi cùng số kỳ trước",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Chuỗi Markov",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Học máy: hồi quy logistic",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Học máy: gradient boosting",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     },
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 0.0,
+     "z": -1.02,
+     "hit3": 0.0
     },
     {
      "name": "Chọn ngẫu nhiên",
-     "n": 0,
-     "mean": null,
-     "z": null,
-     "hit3": null
+     "n": 1,
+     "mean": 1.0,
+     "z": 0.26,
+     "hit3": 0.0
     }
    ],
    "adopt": [],
