@@ -421,7 +421,7 @@
    "best_z": 0.75
   },
   "lotto": {
-   "draws": 1079,
+   "draws": 1080,
    "tested": 540,
    "expected": 0.714,
    "p3": 1.39,
@@ -429,15 +429,15 @@
     {
      "name": "Số nóng (10 kỳ)",
      "n": 540,
-     "mean": 0.757,
-     "z": 1.36,
+     "mean": 0.754,
+     "z": 1.25,
      "hit3": 1.85
     },
     {
      "name": "Số nóng (30 kỳ)",
      "n": 540,
-     "mean": 0.743,
-     "z": 0.89,
+     "mean": 0.741,
+     "z": 0.84,
      "hit3": 2.22
     },
     {
@@ -471,15 +471,15 @@
     {
      "name": "Lặp số kỳ trước",
      "n": 540,
-     "mean": 0.687,
-     "z": -0.86,
+     "mean": 0.689,
+     "z": -0.8,
      "hit3": 1.67
     },
     {
      "name": "Hay đi cùng số kỳ trước",
      "n": 540,
-     "mean": 0.691,
-     "z": -0.74,
+     "mean": 0.693,
+     "z": -0.69,
      "hit3": 1.85
     },
     {
@@ -492,16 +492,16 @@
     {
      "name": "Học máy: hồi quy logistic",
      "n": 540,
-     "mean": 0.654,
-     "z": -1.92,
-     "hit3": 1.11
+     "mean": 0.691,
+     "z": -0.74,
+     "hit3": 0.93
     },
     {
      "name": "Học máy: gradient boosting",
      "n": 540,
-     "mean": 0.665,
-     "z": -1.56,
-     "hit3": 0.74
+     "mean": 0.691,
+     "z": -0.74,
+     "hit3": 1.11
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
@@ -513,120 +513,120 @@
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
      "n": 540,
-     "mean": 0.789,
-     "z": 2.36,
+     "mean": 0.793,
+     "z": 2.48,
      "hit3": 3.15
     },
     {
      "name": "Chọn ngẫu nhiên",
      "n": 540,
-     "mean": 0.722,
-     "z": 0.25,
+     "mean": 0.72,
+     "z": 0.19,
      "hit3": 0.93
     }
    ],
    "forward": [
     {
      "name": "Số nóng (10 kỳ)",
-     "n": 4,
-     "mean": 1.0,
-     "z": 0.78,
+     "n": 5,
+     "mean": 0.8,
+     "z": 0.26,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (30 kỳ)",
-     "n": 4,
+     "n": 5,
      "mean": 1.0,
-     "z": 0.78,
+     "z": 0.87,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (100 kỳ)",
-     "n": 4,
+     "n": 5,
      "mean": 1.0,
-     "z": 0.78,
+     "z": 0.87,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (toàn bộ)",
-     "n": 4,
+     "n": 5,
      "mean": 1.0,
-     "z": 0.78,
+     "z": 0.87,
      "hit3": 0.0
     },
     {
      "name": "Số lạnh (100 kỳ)",
-     "n": 4,
+     "n": 5,
      "mean": 0.0,
-     "z": -1.94,
+     "z": -2.17,
      "hit3": 0.0
     },
     {
      "name": "Số lâu chưa ra (gan)",
-     "n": 4,
-     "mean": 0.25,
-     "z": -1.26,
+     "n": 5,
+     "mean": 0.4,
+     "z": -0.96,
      "hit3": 0.0
     },
     {
      "name": "Lặp số kỳ trước",
-     "n": 4,
-     "mean": 1.0,
-     "z": 0.78,
+     "n": 5,
+     "mean": 1.2,
+     "z": 1.48,
      "hit3": 0.0
     },
     {
      "name": "Hay đi cùng số kỳ trước",
-     "n": 4,
-     "mean": 1.0,
-     "z": 0.78,
+     "n": 5,
+     "mean": 1.2,
+     "z": 1.48,
      "hit3": 0.0
     },
     {
      "name": "Chuỗi Markov",
-     "n": 4,
-     "mean": 0.75,
-     "z": 0.1,
+     "n": 5,
+     "mean": 0.8,
+     "z": 0.26,
      "hit3": 0.0
     },
     {
      "name": "Học máy: hồi quy logistic",
-     "n": 4,
-     "mean": 1.0,
-     "z": 0.78,
+     "n": 5,
+     "mean": 0.8,
+     "z": 0.26,
      "hit3": 0.0
     },
     {
      "name": "Học máy: gradient boosting",
-     "n": 4,
-     "mean": 0.0,
-     "z": -1.94,
+     "n": 5,
+     "mean": 0.4,
+     "z": -0.96,
      "hit3": 0.0
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
-     "n": 4,
-     "mean": 1.25,
-     "z": 1.46,
+     "n": 5,
+     "mean": 1.2,
+     "z": 1.48,
      "hit3": 0.0
     },
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
-     "n": 4,
-     "mean": 0.75,
-     "z": 0.1,
+     "n": 5,
+     "mean": 1.0,
+     "z": 0.87,
      "hit3": 0.0
     },
     {
      "name": "Chọn ngẫu nhiên",
-     "n": 4,
-     "mean": 0.75,
-     "z": 0.1,
+     "n": 5,
+     "mean": 0.8,
+     "z": 0.26,
      "hit3": 0.0
     }
    ],
    "adopt": [],
-   "best_z": 2.36
+   "best_z": 2.48
   }
  }
 }
