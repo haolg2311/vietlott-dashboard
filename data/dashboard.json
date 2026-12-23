@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-23T09:54+07:00",
+ "generated_at": "2026-12-23T13:36+07:00",
  "today": "2026-12-23",
  "weekday": "Thứ 4",
  "commentary": {
   "date": "2026-12-23",
-  "status": "armed",
-  "headline": "Lotto 5/35 đang tiến gần kỳ chia giải.",
+  "status": "normal",
+  "headline": "Power 6/55 kỳ 1441 đáng cân nhắc.",
   "paragraphs": [
-   "Độc đắc Lotto 5/35 đã vượt 12 tỷ. Nếu chưa có người trúng, kỳ 1086 lúc 21h ngày 23/12 là kỳ chia giải, giá trị vé ước tính 9.459đ–11.772đ, khả năng có người trúng Độc đắc và không chia giải khoảng 43–57%. Giá trị vé 10.000đ: Mega 6/45 kỳ 1605 3.359đ, Power 6/55 kỳ 1441 4.951đ, Lotto 5/35 kỳ 1085 5.373đ."
+   "Giá trị vé 10.000đ: Mega 6/45 kỳ 1605 3.359đ, Power 6/55 kỳ 1441 4.951đ, Lotto 5/35 kỳ 1086 3.136đ."
   ]
  },
  "warnings": [],
@@ -16,84 +16,84 @@
   {
    "game": "lotto",
    "name": "Lotto 5/35",
-   "id": 1085,
+   "id": 1086,
    "date": "2026-12-23",
-   "slot": "13h",
+   "slot": "21h",
    "weekday": "Thứ 4",
-   "jackpot": 16080000000,
+   "jackpot": 6240000000.0,
    "jackpot2": 0,
-   "tickets_est": 163000.0,
+   "tickets_est": 224000.0,
    "ev": {
     "fixed": 1734,
-    "jackpot": 3639,
+    "jackpot": 1401,
     "jackpot2": 0,
-    "total": 5373,
-    "pct": 53.7
+    "total": 3136,
+    "pct": 31.4
    },
    "verdict": "Nghỉ",
    "tickets": 0,
    "sets": [
     [
-     7,
-     8,
-     15,
+     13,
+     14,
+     21,
+     26,
      34,
-     35,
-     11
+     10
     ],
     [
-     4,
-     14,
-     15,
+     2,
+     7,
+     13,
      22,
-     27,
-     11
+     35,
+     3
     ]
    ],
-   "crowd": 0.95,
+   "crowd": 0.945,
    "trial": true,
-   "status": "armed",
-   "current_jackpot": 14537666000,
+   "status": "normal",
+   "current_jackpot": 6000000000,
    "trigger": 12000000000.0,
-   "draws_to": 0,
+   "draws_to": 19,
    "target": {
-    "id": 1086,
-    "date": "2026-12-23",
-    "weekday": "Thứ 4",
-    "jackpot": 26310000000.0,
+    "id": 1106,
+    "date": "2027-01-02",
+    "weekday": "Thứ 7",
+    "jackpot": 24280000000.0,
     "tickets": 2930000.0,
     "ev": {
-     "share": 8315,
+     "share": 7677,
      "fixed": 1734,
-     "total": 10049,
-     "pct": 100.5,
+     "total": 9412,
+     "pct": 94.1,
      "hit_pct": 53
     },
-    "jackpot_low": 23670000000.0,
-    "jackpot_high": 27670000000.0,
-    "tickets_low": 2200000.0,
+    "jackpot_low": 15760000000.0,
+    "jackpot_high": 25640000000.0,
+    "tickets_low": 540000.0,
     "tickets_high": 3310000.0,
-    "ev_low": 9459,
-    "ev_high": 11772,
-    "pct_low": 94.6,
-    "pct_high": 117.7,
-    "hit_low": 43,
+    "ev_low": 8893,
+    "ev_high": 29319,
+    "pct_low": 88.9,
+    "pct_high": 293.2,
+    "hit_low": 13,
     "hit_high": 57,
     "back10": 7.0,
-    "pre": 15783000000.0,
-    "per_ticket": 3589,
+    "pre": 13832000000.0,
+    "per_ticket": 3565,
     "basis": [
-     734,
      806,
      874,
      932,
      948,
      988,
      1004,
-     1068
+     1068,
+     1084
     ],
-    "crowd": 0.95,
-    "ev_quiet": 10270
+    "crowd": 0.945,
+    "ev_quiet": 9633
    }
   },
   {
@@ -132,8 +132,7 @@
      43
     ]
    ],
-   "crowd": 0.916,
-   "hold": true
+   "crowd": 0.916
   },
   {
    "game": "power",
@@ -151,8 +150,8 @@
     "total": 4951,
     "pct": 49.5
    },
-   "verdict": "Giữ vé",
-   "tickets": 0,
+   "verdict": "Chơi nhẹ",
+   "tickets": 2,
    "sets": [
     [
      24,
@@ -171,8 +170,7 @@
      50
     ]
    ],
-   "crowd": 0.797,
-   "hold": true
+   "crowd": 0.797
   }
  ],
  "latest": {
@@ -211,20 +209,20 @@
    "jackpot_winners": 0
   },
   "lotto": {
-   "id": 1084,
-   "date": "2026-12-22",
-   "weekday": "Thứ 3",
+   "id": 1085,
+   "date": "2026-12-23",
+   "weekday": "Thứ 4",
    "main": [
-    6,
-    10,
-    24,
-    25,
-    31
+    1,
+    3,
+    11,
+    15,
+    26
    ],
    "extra": [
-    4
+    6
    ],
-   "jackpot": 14537666000,
+   "jackpot": 6000000000,
    "jackpot_winners": 0
   }
  },
@@ -880,6 +878,15 @@
    "basis": "Suy từ số giải Khuyến khích",
    "winners": 0,
    "pct": 112.1
+  },
+  {
+   "id": 1084,
+   "date": "2026-12-22",
+   "jackpot": 14537666000,
+   "tickets": 540000.0,
+   "basis": "Suy từ số giải Khuyến khích",
+   "winners": 0,
+   "pct": 271.9
   }
  ],
  "rolldown_days": [
@@ -1168,6 +1175,17 @@
    "rolled": true,
    "jackpot_winners": 0,
    "value_pct": 114.0
+  },
+  {
+   "id": 1084,
+   "date": "2026-12-22",
+   "pre": null,
+   "jackpot": 14537666000,
+   "tickets": 540000.0,
+   "per_ticket": null,
+   "rolled": true,
+   "jackpot_winners": 0,
+   "value_pct": 271.9
   }
  ],
  "lotto_fixed": 1734,
@@ -1237,7 +1255,7 @@
    ]
   },
   "lotto": {
-   "draws": 1083,
+   "draws": 1084,
    "r": 0.32,
    "validated": 0.867,
    "least": [
@@ -1685,7 +1703,7 @@
     "best_z": 0.6
    },
    "lotto": {
-    "draws": 1083,
+    "draws": 1084,
     "tested": 542,
     "expected": 0.714,
     "p3": 1.39,
@@ -1693,57 +1711,57 @@
      {
       "name": "Số nóng (10 kỳ)",
       "n": 542,
-      "mean": 0.756,
-      "z": 1.34,
+      "mean": 0.755,
+      "z": 1.28,
       "hit3": 1.85
      },
      {
       "name": "Số nóng (30 kỳ)",
       "n": 542,
-      "mean": 0.74,
-      "z": 0.81,
+      "mean": 0.738,
+      "z": 0.75,
       "hit3": 2.21
      },
      {
       "name": "Số nóng (100 kỳ)",
       "n": 542,
-      "mean": 0.712,
-      "z": -0.07,
+      "mean": 0.71,
+      "z": -0.13,
       "hit3": 0.74
      },
      {
       "name": "Số nóng (toàn bộ)",
       "n": 542,
-      "mean": 0.78,
-      "z": 2.1,
+      "mean": 0.779,
+      "z": 2.04,
       "hit3": 1.48
      },
      {
       "name": "Số lạnh (100 kỳ)",
       "n": 542,
-      "mean": 0.69,
-      "z": -0.77,
+      "mean": 0.692,
+      "z": -0.71,
       "hit3": 1.29
      },
      {
       "name": "Số lâu chưa ra (gan)",
       "n": 542,
-      "mean": 0.712,
-      "z": -0.07,
+      "mean": 0.71,
+      "z": -0.13,
       "hit3": 1.11
      },
      {
       "name": "Lặp số kỳ trước",
       "n": 542,
-      "mean": 0.688,
-      "z": -0.83,
+      "mean": 0.685,
+      "z": -0.94,
       "hit3": 1.66
      },
      {
       "name": "Hay đi cùng số kỳ trước",
       "n": 542,
-      "mean": 0.692,
-      "z": -0.71,
+      "mean": 0.688,
+      "z": -0.83,
       "hit3": 1.85
      },
      {
@@ -1763,134 +1781,134 @@
      {
       "name": "Học máy: gradient boosting",
       "n": 542,
-      "mean": 0.67,
-      "z": -1.41,
-      "hit3": 1.29
+      "mean": 0.681,
+      "z": -1.06,
+      "hit3": 1.11
      },
      {
       "name": "Số nóng trong khối 100 kỳ hiện tại",
       "n": 542,
-      "mean": 0.71,
-      "z": -0.13,
-      "hit3": 1.11
+      "mean": 0.705,
+      "z": -0.3,
+      "hit3": 0.92
      },
      {
       "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
       "n": 542,
-      "mean": 0.792,
-      "z": 2.45,
+      "mean": 0.79,
+      "z": 2.39,
       "hit3": 3.14
      },
      {
       "name": "Chọn ngẫu nhiên",
       "n": 542,
-      "mean": 0.725,
-      "z": 0.34,
+      "mean": 0.727,
+      "z": 0.4,
       "hit3": 1.11
      }
     ],
     "forward": [
      {
       "name": "Số nóng (10 kỳ)",
-      "n": 8,
-      "mean": 0.875,
-      "z": 0.62,
+      "n": 9,
+      "mean": 0.778,
+      "z": 0.26,
       "hit3": 0.0
      },
      {
       "name": "Số nóng (30 kỳ)",
-      "n": 8,
-      "mean": 0.75,
-      "z": 0.14,
+      "n": 9,
+      "mean": 0.667,
+      "z": -0.19,
       "hit3": 0.0
      },
      {
       "name": "Số nóng (100 kỳ)",
-      "n": 8,
+      "n": 9,
       "mean": 1.0,
-      "z": 1.1,
+      "z": 1.17,
       "hit3": 0.0
      },
      {
       "name": "Số nóng (toàn bộ)",
-      "n": 8,
-      "mean": 1.0,
-      "z": 1.1,
+      "n": 9,
+      "mean": 0.889,
+      "z": 0.71,
       "hit3": 0.0
      },
      {
       "name": "Số lạnh (100 kỳ)",
-      "n": 8,
-      "mean": 0.125,
-      "z": -2.27,
+      "n": 9,
+      "mean": 0.222,
+      "z": -2.01,
       "hit3": 0.0
      },
      {
       "name": "Số lâu chưa ra (gan)",
-      "n": 8,
-      "mean": 0.375,
-      "z": -1.31,
+      "n": 9,
+      "mean": 0.333,
+      "z": -1.55,
       "hit3": 0.0
      },
      {
       "name": "Lặp số kỳ trước",
-      "n": 8,
-      "mean": 0.875,
-      "z": 0.62,
+      "n": 9,
+      "mean": 0.778,
+      "z": 0.26,
       "hit3": 0.0
      },
      {
       "name": "Hay đi cùng số kỳ trước",
-      "n": 8,
-      "mean": 0.875,
-      "z": 0.62,
+      "n": 9,
+      "mean": 0.778,
+      "z": 0.26,
       "hit3": 0.0
      },
      {
       "name": "Chuỗi Markov",
-      "n": 8,
-      "mean": 0.75,
-      "z": 0.14,
+      "n": 9,
+      "mean": 0.667,
+      "z": -0.19,
       "hit3": 0.0
      },
      {
       "name": "Học máy: hồi quy logistic",
-      "n": 8,
-      "mean": 1.125,
-      "z": 1.58,
-      "hit3": 12.5
+      "n": 9,
+      "mean": 0.778,
+      "z": 0.26,
+      "hit3": 0.0
      },
      {
       "name": "Học máy: gradient boosting",
-      "n": 8,
-      "mean": 0.625,
-      "z": -0.34,
+      "n": 9,
+      "mean": 0.333,
+      "z": -1.55,
       "hit3": 0.0
      },
      {
       "name": "Số nóng trong khối 100 kỳ hiện tại",
-      "n": 8,
-      "mean": 1.125,
-      "z": 1.58,
+      "n": 9,
+      "mean": 1.0,
+      "z": 1.17,
       "hit3": 0.0
      },
      {
       "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
-      "n": 8,
-      "mean": 0.875,
-      "z": 0.62,
+      "n": 9,
+      "mean": 0.778,
+      "z": 0.26,
       "hit3": 0.0
      },
      {
       "name": "Chọn ngẫu nhiên",
-      "n": 8,
-      "mean": 1.125,
-      "z": 1.58,
-      "hit3": 12.5
+      "n": 9,
+      "mean": 1.111,
+      "z": 1.62,
+      "hit3": 11.11
      }
     ],
     "adopt": [],
-    "best_z": 2.45
+    "best_z": 2.39
    }
   }
  },
@@ -2168,18 +2186,18 @@
    }
   },
   "lotto": {
-   "draws": 1084,
+   "draws": 1085,
    "first_id": 1,
-   "last_id": 1084,
+   "last_id": 1085,
    "first_date": "2025-06-29",
-   "chi2": 60.0,
+   "chi2": 60.2,
    "df": 34,
    "p": 0.004,
-   "expected_count": 154.9,
+   "expected_count": 155.0,
    "counts": [
-    158,
+    159,
     146,
-    144,
+    145,
     137,
     136,
     150,
@@ -2187,11 +2205,11 @@
     157,
     141,
     186,
-    161,
+    162,
     124,
     163,
     169,
-    167,
+    168,
     139,
     144,
     155,
@@ -2202,7 +2220,7 @@
     160,
     133,
     154,
-    157,
+    158,
     168,
     173,
     148,
@@ -2214,57 +2232,57 @@
     155
    ],
    "z": [
-    0.27,
-    -0.77,
-    -0.94,
-    -1.55,
-    -1.64,
-    -0.42,
-    0.53,
-    0.19,
-    -1.2,
-    2.7,
-    0.53,
-    -2.68,
-    0.71,
-    1.23,
-    1.05,
-    -1.38,
-    -0.94,
-    0.01,
-    0.27,
-    1.92,
-    -0.94,
-    1.92,
-    0.45,
-    -1.9,
-    -0.07,
-    0.19,
-    1.14,
-    1.57,
-    -0.6,
-    0.62,
-    -1.72,
-    -1.98,
-    0.88,
-    2.53,
-    0.01
+    0.35,
+    -0.78,
+    -0.87,
+    -1.56,
+    -1.65,
+    -0.43,
+    0.52,
+    0.17,
+    -1.21,
+    2.69,
+    0.61,
+    -2.69,
+    0.69,
+    1.21,
+    1.13,
+    -1.39,
+    -0.95,
+    0.0,
+    0.26,
+    1.91,
+    -0.95,
+    1.91,
+    0.43,
+    -1.91,
+    -0.09,
+    0.26,
+    1.13,
+    1.56,
+    -0.61,
+    0.61,
+    -1.74,
+    -2.0,
+    0.87,
+    2.52,
+    0.0
    ],
    "outside": 4,
    "outside_expected": 1.8,
    "hot": {
     "mean": 0.712,
     "expected": 0.714,
-    "z": -0.12,
-    "p": 0.905,
-    "draws": 1054
+    "z": -0.11,
+    "p": 0.914,
+    "draws": 1055
    },
    "cold": {
     "mean": 0.689,
     "expected": 0.714,
-    "z": -1.13,
-    "p": 0.26,
-    "draws": 1054
+    "z": -1.11,
+    "p": 0.266,
+    "draws": 1055
    }
   }
  },
@@ -2701,7 +2719,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 401,
+  "forecasts": 402,
   "start": "2026-11-03",
   "games": {
    "mega": {
@@ -2727,15 +2745,15 @@
     "sets": 26
    },
    "lotto": {
-    "scored": 57,
+    "scored": 58,
     "jackpot_error": 1.4,
-    "tickets_error": 15.0,
-    "scored_all": 98,
+    "tickets_error": 15.2,
+    "scored_all": 99,
     "jackpot_error_all": 1.4,
-    "tickets_error_all": 17.6,
-    "set_hits": 0.702,
+    "tickets_error_all": 17.7,
+    "set_hits": 0.707,
     "set_hits_expected": 0.714,
-    "sets": 114
+    "sets": 116
    }
   },
   "since": "2026-11-24",
@@ -2784,8 +2802,8 @@
    }
   ],
   "target_miss": {
-   "median": 4.0,
-   "count": 20
+   "median": 6.0,
+   "count": 40
   }
  },
  "filter_check": {
