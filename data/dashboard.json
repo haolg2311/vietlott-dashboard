@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23T21:36+07:00",
- "today": "2026-12-23",
- "weekday": "Thứ 4",
+ "generated_at": "2026-12-24T01:12+07:00",
+ "today": "2026-12-24",
+ "weekday": "Thứ 5",
  "commentary": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "normal",
   "headline": "Power 6/55 kỳ 1441 đáng cân nhắc.",
   "paragraphs": [
@@ -2737,7 +2737,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 406,
+  "forecasts": 409,
   "start": "2026-11-03",
   "games": {
    "mega": {
