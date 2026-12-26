@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26T21:36+07:00",
- "today": "2026-12-26",
- "weekday": "Thứ 7",
+ "generated_at": "2026-12-27T03:26+07:00",
+ "today": "2026-12-27",
+ "weekday": "Chủ nhật",
  "commentary": {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "status": "normal",
   "headline": "Power 6/55 kỳ 1443 đáng cân nhắc.",
   "paragraphs": [
@@ -2747,7 +2747,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 432,
+  "forecasts": 435,
   "start": "2026-11-03",
   "games": {
    "mega": {
