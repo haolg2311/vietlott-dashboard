@@ -5,7 +5,7 @@
  "tests": 13,
  "games": {
   "mega": {
-   "draws": 1409,
+   "draws": 1410,
    "tested": 705,
    "expected": 0.8,
    "p3": 2.38,
@@ -13,8 +13,8 @@
     {
      "name": "Số nóng (10 kỳ)",
      "n": 705,
-     "mean": 0.796,
-     "z": -0.14,
+     "mean": 0.797,
+     "z": -0.1,
      "hit3": 1.42
     },
     {
@@ -34,15 +34,15 @@
     {
      "name": "Số nóng (toàn bộ)",
      "n": 705,
-     "mean": 0.776,
-     "z": -0.82,
+     "mean": 0.774,
+     "z": -0.86,
      "hit3": 2.7
     },
     {
      "name": "Số lạnh (100 kỳ)",
      "n": 705,
-     "mean": 0.835,
-     "z": 1.2,
+     "mean": 0.837,
+     "z": 1.25,
      "hit3": 2.13
     },
     {
@@ -55,15 +55,15 @@
     {
      "name": "Lặp số kỳ trước",
      "n": 705,
-     "mean": 0.809,
-     "z": 0.29,
+     "mean": 0.81,
+     "z": 0.34,
      "hit3": 1.99
     },
     {
      "name": "Hay đi cùng số kỳ trước",
      "n": 705,
-     "mean": 0.816,
-     "z": 0.53,
+     "mean": 0.817,
+     "z": 0.58,
      "hit3": 1.99
     },
     {
@@ -76,141 +76,141 @@
     {
      "name": "Học máy: hồi quy logistic",
      "n": 705,
-     "mean": 0.797,
-     "z": -0.1,
-     "hit3": 2.13
+     "mean": 0.787,
+     "z": -0.43,
+     "hit3": 1.56
     },
     {
      "name": "Học máy: gradient boosting",
      "n": 705,
-     "mean": 0.789,
-     "z": -0.38,
-     "hit3": 2.41
+     "mean": 0.762,
+     "z": -1.3,
+     "hit3": 1.42
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
      "n": 705,
-     "mean": 0.81,
-     "z": 0.34,
+     "mean": 0.811,
+     "z": 0.38,
      "hit3": 2.13
     },
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
      "n": 705,
-     "mean": 0.827,
-     "z": 0.91,
+     "mean": 0.828,
+     "z": 0.96,
      "hit3": 2.84
     },
     {
      "name": "Chọn ngẫu nhiên",
      "n": 705,
-     "mean": 0.757,
-     "z": -1.44,
-     "hit3": 1.84
+     "mean": 0.755,
+     "z": -1.54,
+     "hit3": 1.7
     }
    ],
    "forward": [
     {
      "name": "Số nóng (10 kỳ)",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (30 kỳ)",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.5,
+     "z": -0.77,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (100 kỳ)",
-     "n": 3,
-     "mean": 1.0,
-     "z": 0.44,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Số nóng (toàn bộ)",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.5,
+     "z": -0.77,
      "hit3": 0.0
     },
     {
      "name": "Số lạnh (100 kỳ)",
-     "n": 3,
+     "n": 4,
      "mean": 1.0,
-     "z": 0.44,
+     "z": 0.51,
      "hit3": 0.0
     },
     {
      "name": "Số lâu chưa ra (gan)",
-     "n": 3,
-     "mean": 0.333,
-     "z": -1.03,
+     "n": 4,
+     "mean": 0.5,
+     "z": -0.77,
      "hit3": 0.0
     },
     {
      "name": "Lặp số kỳ trước",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Hay đi cùng số kỳ trước",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Chuỗi Markov",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Học máy: hồi quy logistic",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Học máy: gradient boosting",
-     "n": 3,
-     "mean": 0.333,
-     "z": -1.03,
+     "n": 4,
+     "mean": 0.25,
+     "z": -1.4,
      "hit3": 0.0
     },
     {
      "name": "Số nóng trong khối 100 kỳ hiện tại",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     },
     {
      "name": "Số ra nhiều theo cùng thứ, cùng khung giờ",
-     "n": 3,
-     "mean": 0.0,
-     "z": -1.77,
+     "n": 4,
+     "mean": 0.25,
+     "z": -1.4,
      "hit3": 0.0
     },
     {
      "name": "Chọn ngẫu nhiên",
-     "n": 3,
-     "mean": 0.667,
-     "z": -0.29,
+     "n": 4,
+     "mean": 0.75,
+     "z": -0.13,
      "hit3": 0.0
     }
    ],
    "adopt": [],
-   "best_z": 1.2
+   "best_z": 1.25
   },
   "power": {
    "draws": 1442,
