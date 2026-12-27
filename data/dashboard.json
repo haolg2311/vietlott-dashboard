@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27T21:37+07:00",
- "today": "2026-12-27",
- "weekday": "Chủ nhật",
+ "generated_at": "2026-12-28T02:08+07:00",
+ "today": "2026-12-28",
+ "weekday": "Thứ 2",
  "commentary": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "status": "normal",
   "headline": "Power 6/55 kỳ 1443 đáng cân nhắc.",
   "paragraphs": [
@@ -2331,7 +2331,7 @@
  },
  "portfolio": {
   "start": "2026-11-02",
-  "week_used": 6,
+  "week_used": 2,
   "week_cap": 10,
   "spent": 410000,
   "returned": 20000,
@@ -2747,7 +2747,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 441,
+  "forecasts": 444,
   "start": "2026-11-03",
   "games": {
    "mega": {
