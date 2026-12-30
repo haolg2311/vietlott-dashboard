@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30T21:36+07:00",
- "today": "2026-12-30",
- "weekday": "Thứ 4",
+ "generated_at": "2026-12-31T01:00+07:00",
+ "today": "2026-12-31",
+ "weekday": "Thứ 5",
  "commentary": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "near",
   "headline": "Lotto 5/35 đang tiến gần kỳ chia giải.",
   "paragraphs": [
@@ -2831,7 +2831,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 465,
+  "forecasts": 468,
   "start": "2026-11-03",
   "games": {
    "mega": {
