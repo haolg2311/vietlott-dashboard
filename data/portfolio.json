@@ -1918,7 +1918,19 @@
     45
    ]
   ],
-  "status": "pending"
+  "status": "done",
+  "returned": 0,
+  "returned_baseline": 0,
+  "jackpot_hits": [],
+  "numbers": [
+   9,
+   12,
+   23,
+   32,
+   51,
+   54,
+   39
+  ]
  },
  {
   "game": "mega",
@@ -1926,6 +1938,16 @@
   "date": "2027-01-01",
   "verdict": "Nghỉ",
   "ev_pct": 30.5,
+  "tickets": [],
+  "baseline": [],
+  "status": "pending"
+ },
+ {
+  "game": "power",
+  "id": 1445,
+  "date": "2027-01-02",
+  "verdict": "Giữ vé",
+  "ev_pct": 67.0,
   "tickets": [],
   "baseline": [],
   "status": "pending"
