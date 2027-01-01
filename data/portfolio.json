@@ -2005,7 +2005,18 @@
     7
    ]
   ],
-  "status": "pending"
+  "status": "done",
+  "returned": 0,
+  "returned_baseline": 0,
+  "jackpot_hits": [],
+  "numbers": [
+   6,
+   9,
+   14,
+   16,
+   35,
+   8
+  ]
  },
  {
   "game": "mega",
