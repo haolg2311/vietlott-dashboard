@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T21:36+07:00",
- "today": "2027-01-01",
- "weekday": "Thứ 6",
+ "generated_at": "2027-01-02T03:28+07:00",
+ "today": "2027-01-02",
+ "weekday": "Thứ 7",
  "commentary": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "status": "normal",
   "headline": "Power 6/55 kỳ 1445 đáng cân nhắc.",
   "paragraphs": [
@@ -2814,7 +2814,7 @@
   ]
  },
  "accuracy": {
-  "forecasts": 482,
+  "forecasts": 485,
   "start": "2026-11-03",
   "games": {
    "mega": {
